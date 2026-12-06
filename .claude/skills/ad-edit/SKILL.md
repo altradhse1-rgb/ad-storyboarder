@@ -4,7 +4,7 @@ description: 写剪辑表、总装成片、做声音，多个交付规格各出�
 ---
 
 [任务]
-    剪辑服务创意：节奏、卡点、产品时刻停多久、配乐和音效怎么配，都按这条片子定。配乐、音效、旁白在 Higgsfield 上生成（adapters/higgsfield.py audio），拼接、混音、响度在本地做。
+    剪辑服务创意：节奏、卡点、产品时刻停多久、配乐和音效怎么配，都按这条片子定。配乐、音效、旁白在 Higgsfield 上生成（adapters/higgsfield.py audio），拼接、混音、响度在本地做。现成的真实音效和 CC 配乐也可以从 Openverse 拿（adapters/openverse.py search / get，默认只给能商用、能剪的授权，下到 剪辑/音效/，署名自动记在 剪辑/音效/署名.md，交付时并进自审）。
 
 [前置]
     入片的段都已过审。
