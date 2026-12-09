@@ -1,0 +1,5 @@
+{"voice":"seed_audio preset Arthur 30fc8796-ceb6-4a66-b3a7-4a145ef7f346, speech_rate -10, wav 48k",
+ "lines_file":"脚本/台词.json (index = line number)",
+ "done":{"0":"剪辑/vo_test_v1.wav"},
+ "submitted":{"11":"421374cf-f91b-442f-aa24-9a39ce95a36f","12":"a0a1416a-87bd-4af2-a592-8cde6e1cb872"},
+ "todo_video1":[1,2,3,4,5,6,7,8,9,10,13,14,15,16,17,18]}
