@@ -1,1 +1,15 @@
-{"job_id":"fd8be751-5bae-4be3-97e0-cef4966f6c54","what":"V1_C01 shots 1.1-1.5 30s","submitted":"2026-12-09T14:40Z"}
+{
+ "job_id": "fd8be751-5bae-4be3-97e0-cef4966f6c54",
+ "what": "V1_C01 shots 1.1-1.5 30s",
+ "submitted": "2026-12-09T14:40Z",
+ "status": "done",
+ "file": "生成/clips/V1_C01.mp4",
+ "gate": {
+  "logo": "pass - red ALTRAD badge on helmets (New Employee close-up 16-20s)",
+  "character": "pass - mascot, no face, visor, ear defenders, coverall colours orange/blue/red/yellow correct; New Employee helmet stripes run round the crown (close to spec)",
+  "artefacts": "none seen in tile",
+  "props": "shot 1.1/1.2: falling item is a U-bolt with nut, not a scaffold coupler - usable, reshoot at the end only if the queue allows",
+  "audio": "has native SFX track"
+ },
+ "verdict": "accepted (provisional)"
+}
