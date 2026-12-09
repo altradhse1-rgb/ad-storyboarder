@@ -1,5 +1,23 @@
-{"uploaded": "2026-12-09",
+{
+ "uploaded": "2026-12-09",
  "main_front.png": "a03738d8-b670-4b4a-a0b1-a81e37115af9",
  "main_side.png": "e7adda3c-f6e0-4e38-b37f-ca04dc5e5c6a",
  "main_back.png": "ef02f196-632a-4cd5-bd42-81e41b43b32e",
- "note": "User's own character views (source: chat upload 2026-12-09). Checkerboard background is baked into the pixels, not real transparency."}
+ "note": "User's own character views (source: chat upload 2026-12-09). Checkerboard background is baked into the pixels, not real transparency.",
+ "colourways": {
+  "Scaffolder1_blue": {
+   "front": "44f67198-b29f-40c1-8941-26f80aa3c96c",
+   "side": "49c18d09-a200-44c5-9252-3c9a682c463f"
+  },
+  "Scaffolder2_orange": {
+   "front": "15544d6f-909b-4952-b65b-408effbf7eef",
+   "side": "07576e45-115f-4adf-a8a7-9f298877db82"
+  },
+  "NewEmployee_yellow": {
+   "front": "8450162f-7cfd-446b-acc3-209f8d03ae95",
+   "side": "668e2362-5c41-485f-ad44-c2ebbaac90f6"
+  },
+  "note": "配色/*.png: user's own views with only red coverall pixels recoloured (luminance kept); top 36% of image untouched so the red ALTRAD helmet badge stays. Made 2026-12-09."
+ },
+ "altrad_logo.png": "509bca16-c2c3-4753-8bf7-bd980c25f1b2"
+}
