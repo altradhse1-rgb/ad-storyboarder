@@ -12,19 +12,19 @@
   "7": "剪辑/vo_v1_L07.wav",
   "8": "剪辑/vo_v1_L08.wav",
   "9": "剪辑/vo_v1_L09.wav",
-  "10": "剪辑/vo_v1_L10.wav"
+  "10": "剪辑/vo_v1_L10.wav",
+  "11": "剪辑/vo_v1_L11.wav",
+  "12": "剪辑/vo_v1_L12.wav"
  },
  "submitted": {
-  "11": "e3f0253e-daf4-4684-a3fe-af7529d033e0",
-  "12": "d9606296-5910-402e-873a-e6a73b5b4bf5"
+  "13": "1bc5539c-d1bd-4708-a63f-886a86274da9",
+  "14": "8df504ba-5cb6-4484-b5b0-9561c5caa78a"
  },
  "voice_tests": {
   "201 described voice A": "a4eeea17-c5ee-4ac8-ad12-c785c497b178",
   "202 described voice B": "7a556dbf-84b6-4203-9e6c-bb4b7530e5b5"
  },
  "todo": [
-  11,
-  12,
   13,
   14,
   15,
@@ -94,5 +94,8 @@
  "obsolete": {
   "11": "剪辑/vo_arthur_11.wav (obsolete)",
   "12": "剪辑/vo_arthur_12.wav (obsolete)"
- }
+ },
+ "recheck": [
+  "11 (rough transcript may show extra words)"
+ ]
 }
