@@ -36,19 +36,19 @@
   "31": "剪辑/vo_v2_L12.wav",
   "32": "剪辑/vo_v2_L13.wav",
   "33": "剪辑/vo_v3_L00.wav",
-  "34": "剪辑/vo_v3_L01.wav"
+  "34": "剪辑/vo_v3_L01.wav",
+  "35": "剪辑/vo_v3_L02.wav",
+  "36": "剪辑/vo_v3_L03.wav"
  },
  "submitted": {
-  "35": "64da140c-c18f-4ce1-8466-226e34f7ea00",
-  "36": "effb5b0c-8a31-4af7-abbb-23e06f6d9a01"
+  "37": "7b440885-d2e0-4d2c-a731-a13721412fd2",
+  "38": "274f28d0-2c4c-402f-8827-5b00abc5a807"
  },
  "voice_tests": {
   "201 described voice A": "a4eeea17-c5ee-4ac8-ad12-c785c497b178",
   "202 described voice B": "7a556dbf-84b6-4203-9e6c-bb4b7530e5b5"
  },
  "todo": [
-  35,
-  36,
   37,
   38,
   39,
