@@ -1,1 +1,22 @@
-{"job_id":"347ed89d-763d-47fd-9eb5-81b72444909c","what":"V1_C02 30s","submitted":"2026-12-09T17:54Z"}
+{
+ "job_id": "347ed89d-763d-47fd-9eb5-81b72444909c",
+ "what": "V1_C02 30s",
+ "submitted": "2026-12-09T17:54Z",
+ "status": "done",
+ "file": "生成/clips/V1_C02.mp4",
+ "duration": 30.04,
+ "gate": {
+  "verdict": "accepted (provisional)",
+  "checked": "2026-12-09T21:09Z",
+  "logo": "pass - red ALTRAD badge with white bird on Supervisor helmet front (证据/V1_C02_logo.jpg)",
+  "character": "pass - Supervisor red coverall, ED chest badge, visor no face, ear defenders, silver bands; Scaffolder 2 orange coverall in shot 3",
+  "location": "pass - same scaffold/plant/sunrise light as V1_C01 and plate",
+  "action": "shot 1.6 supervisor looks up then gestures to camera; 1.7 tube rolls along boards and is gone by end; 1.8 orange scaffolder tightens fitting with spanner, part beside gap",
+  "artefacts": "none seen in tile",
+  "props": "1.8 the loose part reads as a hex nut rather than a coupler - same note as C01; acceptable for training read",
+  "evidence": [
+   "证据/V1_C02_tile.jpg",
+   "证据/V1_C02_logo.jpg"
+  ]
+ }
+}
