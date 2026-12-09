@@ -75,19 +75,19 @@
   "70": "剪辑/vo_v5_L09.wav",
   "71": "剪辑/vo_v5_L10.wav",
   "72": "剪辑/vo_v5_L11.wav",
-  "73": "剪辑/vo_v5_L12.wav"
+  "73": "剪辑/vo_v5_L12.wav",
+  "74": "剪辑/vo_v5_L13.wav",
+  "75": "剪辑/vo_v5_L14.wav"
  },
  "submitted": {
-  "74": "4bec8106-ed3d-4f1b-a2cd-83792fe37d6d",
-  "75": "12abfdbf-3aea-49ae-b947-0f9afea2fed6"
+  "76": "748c4d0c-2df4-429a-b3d2-9db168feff91",
+  "77": "8d478af7-010f-4680-8d2d-76fdeb8e3267"
  },
  "voice_tests": {
   "201 described voice A": "a4eeea17-c5ee-4ac8-ad12-c785c497b178",
   "202 described voice B": "7a556dbf-84b6-4203-9e6c-bb4b7530e5b5"
  },
  "todo": [
-  74,
-  75,
   76,
   77
  ],
@@ -112,5 +112,6 @@
   72,
   73
  ],
- "voice_notes": "New Employee voice = job ce4dc41d-6508-43fe-8231-9ec41593ea3c (vo_v3_L00.wav, median pitch 127 Hz vs narrator ~100-119 Hz); use it as audio_references for all NEW EMPLOYEE lines. PA lines need a tannoy voice. | PA: seed_audio, no reference, announcer prompt; tannoy EQ added in edit (first try line 48) | PA line 48 ok: median pitch 167 Hz vs narrator ~98 Hz, distinct | PA: no-ref prompt drifts (L08 came 140 Hz vs 167); all PA now referenced to job 81e84f31; L08 regen d15b5094 | L08 regen ok 174 Hz; may have a leading \"the\" - trim in edit | L68 prompt spells RLIC as R-L-I-C so it is read as letters"
+ "voice_notes": "New Employee voice = job ce4dc41d-6508-43fe-8231-9ec41593ea3c (vo_v3_L00.wav, median pitch 127 Hz vs narrator ~100-119 Hz); use it as audio_references for all NEW EMPLOYEE lines. PA lines need a tannoy voice. | PA: seed_audio, no reference, announcer prompt; tannoy EQ added in edit (first try line 48) | PA line 48 ok: median pitch 167 Hz vs narrator ~98 Hz, distinct | PA: no-ref prompt drifts (L08 came 140 Hz vs 167); all PA now referenced to job 81e84f31; L08 regen d15b5094 | L08 regen ok 174 Hz; may have a leading \"the\" - trim in edit | L68 prompt spells RLIC as R-L-I-C so it is read as letters",
+ "recheck_result": "2026-12-09T23:24Z length check (speech time vs word count): all recheck lines 2.4-3.3 words/s vs median 2.9 - no missing/extra words; no regen. Rough-transcript garble is the recogniser, not the audio. Final ear check happens in the edit."
 }
