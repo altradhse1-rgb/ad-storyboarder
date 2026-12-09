@@ -34,19 +34,19 @@
   "29": "剪辑/vo_v2_L10.wav",
   "30": "剪辑/vo_v2_L11.wav",
   "31": "剪辑/vo_v2_L12.wav",
-  "32": "剪辑/vo_v2_L13.wav"
+  "32": "剪辑/vo_v2_L13.wav",
+  "33": "剪辑/vo_v3_L00.wav",
+  "34": "剪辑/vo_v3_L01.wav"
  },
  "submitted": {
-  "33": "ce4dc41d-6508-43fe-8231-9ec41593ea3c",
-  "34": "1028ee18-7be5-413b-8ca8-d805c7f2b70b"
+  "35": "64da140c-c18f-4ce1-8466-226e34f7ea00",
+  "36": "effb5b0c-8a31-4af7-abbb-23e06f6d9a01"
  },
  "voice_tests": {
   "201 described voice A": "a4eeea17-c5ee-4ac8-ad12-c785c497b178",
   "202 described voice B": "7a556dbf-84b6-4203-9e6c-bb4b7530e5b5"
  },
  "todo": [
-  33,
-  34,
   35,
   36,
   37,
@@ -99,5 +99,5 @@
   "11 (rough transcript may show extra words)",
   "28 (zig-zag line; rough transcript garbled — listen-check in edit)"
  ],
- "voice_notes": "New Employee lines (speaker NEW EMPLOYEE*) use a separate young nervous Indian English male voice, no narrator reference; first try idx 33. PA lines need a tannoy voice."
+ "voice_notes": "New Employee voice = job ce4dc41d-6508-43fe-8231-9ec41593ea3c (vo_v3_L00.wav, median pitch 127 Hz vs narrator ~100-119 Hz); use it as audio_references for all NEW EMPLOYEE lines. PA lines need a tannoy voice."
 }
