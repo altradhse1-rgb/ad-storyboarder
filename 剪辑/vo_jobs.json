@@ -50,19 +50,19 @@
   "45": "剪辑/vo_v3_L12.wav",
   "46": "剪辑/vo_v3_L13.wav",
   "47": "剪辑/vo_v3_L14.wav",
-  "48": "剪辑/vo_v4_L00.wav"
+  "48": "剪辑/vo_v4_L00.wav",
+  "49": "剪辑/vo_v4_L01.wav",
+  "50": "剪辑/vo_v4_L02.wav"
  },
  "submitted": {
-  "49": "78d3d46d-9e73-47e7-982b-fe8d1dd3d5e6",
-  "50": "f5be93ab-beb3-4a73-bf4b-8c6ddf1ae50b"
+  "51": "69cc96b3-e123-4b94-92d7-070065e378de",
+  "52": "09ad1789-c9ad-4215-947e-310747ae93b3"
  },
  "voice_tests": {
   "201 described voice A": "a4eeea17-c5ee-4ac8-ad12-c785c497b178",
   "202 described voice B": "7a556dbf-84b6-4203-9e6c-bb4b7530e5b5"
  },
  "todo": [
-  49,
-  50,
   51,
   52,
   53,
@@ -98,7 +98,8 @@
  "recheck": [
   "11 (rough transcript may show extra words)",
   "28 (zig-zag line; rough transcript garbled — listen-check in edit)",
-  44
+  44,
+  49
  ],
  "voice_notes": "New Employee voice = job ce4dc41d-6508-43fe-8231-9ec41593ea3c (vo_v3_L00.wav, median pitch 127 Hz vs narrator ~100-119 Hz); use it as audio_references for all NEW EMPLOYEE lines. PA lines need a tannoy voice. | PA: seed_audio, no reference, announcer prompt; tannoy EQ added in edit (first try line 48) | PA line 48 ok: median pitch 167 Hz vs narrator ~98 Hz, distinct"
 }
