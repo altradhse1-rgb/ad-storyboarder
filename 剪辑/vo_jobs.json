@@ -59,19 +59,19 @@
   "54": "剪辑/vo_v4_L06.wav",
   "55": "剪辑/vo_v4_L07.wav",
   "56": "剪辑/vo_v4_L08.wav",
-  "57": "剪辑/vo_v4_L09.wav"
+  "57": "剪辑/vo_v4_L09.wav",
+  "58": "剪辑/vo_v4_L10.wav",
+  "59": "剪辑/vo_v4_L11.wav"
  },
  "submitted": {
-  "58": "f39bad7a-21ef-4fb4-9efd-305ab24ca969",
-  "59": "f3a2cf21-ad9b-4963-acc3-e03b8733b851"
+  "60": "86dc994b-fcb6-4cb0-928e-72d399fcf926",
+  "61": "dff5efc1-9abb-4169-8206-da9cf4d5e33e"
  },
  "voice_tests": {
   "201 described voice A": "a4eeea17-c5ee-4ac8-ad12-c785c497b178",
   "202 described voice B": "7a556dbf-84b6-4203-9e6c-bb4b7530e5b5"
  },
  "todo": [
-  58,
-  59,
   60,
   61,
   62,
