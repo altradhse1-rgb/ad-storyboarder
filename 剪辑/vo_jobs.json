@@ -44,19 +44,19 @@
   "39": "剪辑/vo_v3_L06.wav",
   "40": "剪辑/vo_v3_L07.wav",
   "41": "剪辑/vo_v3_L08.wav",
-  "42": "剪辑/vo_v3_L09.wav"
+  "42": "剪辑/vo_v3_L09.wav",
+  "43": "剪辑/vo_v3_L10.wav",
+  "44": "剪辑/vo_v3_L11.wav"
  },
  "submitted": {
-  "43": "c7b76a0f-ed11-45cf-a829-bc3bc6c39062",
-  "44": "db9f0afc-a4ec-4a3f-84fc-23aadc0fa3c4"
+  "45": "5a3c62e9-fc26-4b89-a5ab-b61ef4677778",
+  "46": "cba596b5-68ca-4a18-a5c9-23bc8c5a72ed"
  },
  "voice_tests": {
   "201 described voice A": "a4eeea17-c5ee-4ac8-ad12-c785c497b178",
   "202 described voice B": "7a556dbf-84b6-4203-9e6c-bb4b7530e5b5"
  },
  "todo": [
-  43,
-  44,
   45,
   46,
   47,
@@ -97,7 +97,8 @@
  },
  "recheck": [
   "11 (rough transcript may show extra words)",
-  "28 (zig-zag line; rough transcript garbled — listen-check in edit)"
+  "28 (zig-zag line; rough transcript garbled — listen-check in edit)",
+  44
  ],
  "voice_notes": "New Employee voice = job ce4dc41d-6508-43fe-8231-9ec41593ea3c (vo_v3_L00.wav, median pitch 127 Hz vs narrator ~100-119 Hz); use it as audio_references for all NEW EMPLOYEE lines. PA lines need a tannoy voice."
 }
