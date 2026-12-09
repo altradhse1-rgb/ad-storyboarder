@@ -7,14 +7,14 @@
   "12": "剪辑/vo_arthur_12.wav (obsolete)",
   "1": "剪辑/vo_v1_L01.wav",
   "2": "剪辑/vo_v1_L02.wav",
-  "4": "剪辑/vo_v1_L04.wav"
+  "4": "剪辑/vo_v1_L04.wav",
+  "3": "剪辑/vo_v1_L03.wav"
  },
  "submitted": {
-  "3": "b1d7b4fc-d099-4f0b-ab67-624fd054b3ef",
-  "5": "74165526-dad8-419f-9bfa-7fce5e9e3d5d"
+  "5": "74165526-dad8-419f-9bfa-7fce5e9e3d5d",
+  "6": "310103e1-6d0a-449e-9380-1d95f275d2f4"
  },
  "todo_video1": [
-  6,
   7,
   8,
   9,
