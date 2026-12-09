@@ -32,19 +32,19 @@
   "27": "剪辑/vo_v2_L08.wav",
   "28": "剪辑/vo_v2_L09.wav",
   "29": "剪辑/vo_v2_L10.wav",
-  "30": "剪辑/vo_v2_L11.wav"
+  "30": "剪辑/vo_v2_L11.wav",
+  "31": "剪辑/vo_v2_L12.wav",
+  "32": "剪辑/vo_v2_L13.wav"
  },
  "submitted": {
-  "31": "747c4fec-cc70-406c-893d-c6bc9ecaa434",
-  "32": "6018d784-29d1-4156-b5a0-3504f8e86bbc"
+  "33": "ce4dc41d-6508-43fe-8231-9ec41593ea3c",
+  "34": "1028ee18-7be5-413b-8ca8-d805c7f2b70b"
  },
  "voice_tests": {
   "201 described voice A": "a4eeea17-c5ee-4ac8-ad12-c785c497b178",
   "202 described voice B": "7a556dbf-84b6-4203-9e6c-bb4b7530e5b5"
  },
  "todo": [
-  31,
-  32,
   33,
   34,
   35,
@@ -98,5 +98,6 @@
  "recheck": [
   "11 (rough transcript may show extra words)",
   "28 (zig-zag line; rough transcript garbled — listen-check in edit)"
- ]
+ ],
+ "voice_notes": "New Employee lines (speaker NEW EMPLOYEE*) use a separate young nervous Indian English male voice, no narrator reference; first try idx 33. PA lines need a tannoy voice."
 }
