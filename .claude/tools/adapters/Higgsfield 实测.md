@@ -43,3 +43,5 @@
 - Seed Audio 不挂预设音色、只在提示词里写音色描述（"Indian English male narrator…He says: …"）：只念引号里的台词，不念描述（2026-12-09，两条都核过）；但每条会随机换一个人声，要全片一致得挂一条定稿声音当 audio_references（值可以直接写那条音频的任务号）。
 - 本机听写：huggingface 被网络拦，faster-whisper 下不了模型；pip 装 pocketsphinx（自带英文模型）能粗听写，够判断"念没念多余的话"，不够判断一字不差（2026-12-09）。
 - 试用 unlimited 的图和视频（2026-12-09）：05:00–09:18 UTC 之间 nano_banana_pro 约 20 张、Seedance 2.5 4 条（23–25 秒、带首帧和参考图）都按 0 积分正常出了，间隔约 8 分钟一条。09:18 之后提交的图和视频一律停在 "waiting"，不开始（11:31 提交的到 12:50 仍是 waiting；12:51 新提交的 nano_banana_pro 也直接进 waiting，且显示成 nano_banana_2）。同一时间音频照常 8–10 分钟出。像是图/视频的 unlimited 有隐藏的日用量，用完后排到之后再跑；什么时候恢复不知道。账户上没有别的在跑。
+
+- 2026-12-09 14:38 UTC: the trial queue moved again after ~5h20m stuck (jobs submitted 09:18–11:31 finished; result files stamped 11:31). Line-up image + shot 1.1 test came back. Not a hard daily cap — a long server queue for unlimited jobs.
