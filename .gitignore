@@ -1,0 +1,8 @@
+生成/**/*.mp4
+生成/**/*.png
+生成/**/*.jpg
+素材库/**/*.mp4
+剪辑/缓存/
+final/**/*.mp4
+.claude/tools/__pycache__/
+.claude/tools/adapters/__pycache__/

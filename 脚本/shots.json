@@ -1,0 +1,1394 @@
+[
+ {
+  "id": "S1_1",
+  "shot": "1.1",
+  "video": 1,
+  "at": "0:00",
+  "dur": 5,
+  "image_prompt": "Extreme close-up of a single steel scaffold coupler resting on the very edge of a timber scaffold board, 20 metres up on a refinery process unit, orange sunrise behind the pipe racks.",
+  "motion_prompt": "Very slow push-in on the coupler. Only heat haze and a little dust move. Light wind.",
+  "cast": [],
+  "lipsync": false,
+  "reuse": false
+ },
+ {
+  "id": "S1_2",
+  "shot": "1.2",
+  "video": 1,
+  "at": "0:06",
+  "dur": 5,
+  "image_prompt": "Close-up at board level: the black safety boot and red coverall leg of @Scaffolder2 stepping past the coupler on the board edge.",
+  "motion_prompt": "The boot brushes the coupler, which tips over the edge. Motion slows to an almost frozen slow motion with the coupler just below the board. Locked camera.",
+  "cast": [
+   "Scaffolder2"
+  ],
+  "lipsync": false,
+  "reuse": false
+ },
+ {
+  "id": "S1_3",
+  "shot": "1.3",
+  "video": 1,
+  "at": "0:15",
+  "dur": 10,
+  "image_prompt": "A steel coupler frozen in mid-air beside a tall tube scaffold. Below it: three scaffold lifts, @Scaffolder1 on a red internal ladder, and on the ground a worker in full PPE reading a permit with his head down.",
+  "motion_prompt": "Time-freeze move: everything stays frozen while the camera travels slowly straight down the fall path, past the three lifts and the man on the ladder, ending on the worker reading the permit.",
+  "cast": [
+   "Scaffolder1"
+  ],
+  "lipsync": false,
+  "reuse": false
+ },
+ {
+  "id": "S1_4",
+  "shot": "1.4",
+  "video": 1,
+  "at": "0:28",
+  "dur": 5,
+  "image_prompt": "Low angle looking up the scaffold, the coupler in the air above the camera.",
+  "motion_prompt": "Real speed: the coupler drops fast toward the camera with motion blur. Cut just before it reaches the ground.",
+  "cast": [],
+  "lipsync": false,
+  "reuse": false
+ },
+ {
+  "id": "S1_5",
+  "shot": "1.5",
+  "video": 1,
+  "at": "0:32",
+  "dur": 5,
+  "image_prompt": "Silhouette of a tall refinery scaffold against an orange sunrise sky, empty space in the centre for the title.",
+  "motion_prompt": "Slow drift sideways, clouds moving gently.",
+  "cast": [],
+  "lipsync": false,
+  "reuse": false
+ },
+ {
+  "id": "S1_6",
+  "shot": "1.6",
+  "video": 1,
+  "at": "0:38",
+  "dur": 10,
+  "image_prompt": "LIP-SYNC. @Supervisor standing on the ground beside the scaffold, next to red-and-white barricade tape, medium shot at eye level.",
+  "motion_prompt": "The supervisor looks up at the scaffold, then turns to camera and speaks calmly. Static camera.",
+  "cast": [
+   "Supervisor"
+  ],
+  "lipsync": true,
+  "reuse": false
+ },
+ {
+  "id": "S1_7",
+  "shot": "1.7",
+  "video": 1,
+  "at": "0:48",
+  "dur": 10,
+  "image_prompt": "Side view of a scaffold working platform at height with an open gap between two boards, wide enough for a spanner. A loose steel tube lies on the boards a short distance from the gap.",
+  "motion_prompt": "A slight vibration from nearby work sets the tube rolling. It gathers speed, drops into the gap and falls out of frame. Static camera with a slight shake.",
+  "cast": [],
+  "lipsync": false,
+  "reuse": false
+ },
+ {
+  "id": "S1_8",
+  "shot": "1.8",
+  "video": 1,
+  "at": "0:56",
+  "dur": 10,
+  "image_prompt": "Close-up: @Scaffolder2 kneeling on the platform, tightening a fitting with a spanner. A coupler rests on the board right beside an open board gap, next to his knee.",
+  "motion_prompt": "Scaffolder 2 shifts his weight and his knee lightly brushes the coupler. The small touch slides it the last few centimetres and it drops through the gap. Slow motion at the moment of contact.",
+  "cast": [
+   "Scaffolder2"
+  ],
+  "lipsync": false,
+  "reuse": false
+ },
+ {
+  "id": "S1_9a",
+  "shot": "1.9a",
+  "video": 1,
+  "at": "1:04",
+  "dur": 10,
+  "image_prompt": "@Scaffolder2 on a scaffold platform holding a long steel tube. A spanner lies on the boards near an open gap.",
+  "motion_prompt": "Scaffolder 2 swings the tube round to position it. The end of the tube clips the spanner, which is flicked across the boards, spins and falls through the gap. Slow motion, then full speed.",
+  "cast": [
+   "Scaffolder2"
+  ],
+  "lipsync": false,
+  "reuse": false
+ },
+ {
+  "id": "S1_9b",
+  "shot": "1.9b",
+  "video": 1,
+  "at": "1:10",
+  "dur": 5,
+  "image_prompt": "Close-up of scaffold boards with a small board clip near a gap and a canvas fittings bag nearby.",
+  "motion_prompt": "A board slid into place pushes the clip into the gap. A dragged fittings bag nudges a steel pin over the edge. Quick, natural movement.",
+  "cast": [],
+  "lipsync": false,
+  "reuse": false
+ },
+ {
+  "id": "S1_10",
+  "shot": "1.10",
+  "video": 1,
+  "at": "1:16",
+  "dur": 10,
+  "image_prompt": "@Scaffolder1 kneeling on a fully boarded scaffold platform, boards butted tight with no gaps between boards or at the standards.",
+  "motion_prompt": "Scaffolder 1 pushes the last board tight, then runs his gloved hand slowly along the joint and gives a small satisfied nod.",
+  "cast": [
+   "Scaffolder1"
+  ],
+  "lipsync": false,
+  "reuse": false
+ },
+ {
+  "id": "S1_11",
+  "shot": "1.11",
+  "video": 1,
+  "at": "1:28",
+  "dur": 10,
+  "image_prompt": "Low angle at the edge of a scaffold platform with guardrails but no toe board, a short steel tube lying on the boards.",
+  "motion_prompt": "A boot kicks the tube along the boards. It rolls straight off the open edge and falls.",
+  "cast": [],
+  "lipsync": false,
+  "reuse": false
+ },
+ {
+  "id": "S1_12",
+  "shot": "1.12",
+  "video": 1,
+  "at": "1:38",
+  "dur": 10,
+  "image_prompt": "@Scaffolder1 fitting a timber toe board along the full edge of the same platform, clamped to the standards.",
+  "motion_prompt": "Scaffolder 1 clamps the toe board in place. The same short tube rolls toward the edge, hits the toe board and stops dead.",
+  "cast": [
+   "Scaffolder1"
+  ],
+  "lipsync": false,
+  "reuse": false
+ },
+ {
+  "id": "S1_13",
+  "shot": "1.13",
+  "video": 1,
+  "at": "1:50",
+  "dur": 10,
+  "image_prompt": "@Scaffolder2 working at height, reaching out. A spanner hangs loose in his tool belt with no lanyard (the only missing item).",
+  "motion_prompt": "The spanner slips from his hand and falls in slow motion past the lifts below.",
+  "cast": [
+   "Scaffolder2"
+  ],
+  "lipsync": false,
+  "reuse": false
+ },
+ {
+  "id": "S1_14",
+  "shot": "1.14",
+  "video": 1,
+  "at": "2:02",
+  "dur": 10,
+  "image_prompt": "Close-up of @Scaffolder1's tool belt and gloved hand holding a spanner, with a coiled tool lanyard.",
+  "motion_prompt": "Scaffolder 1 clips the spanner to the lanyard and lets go on purpose. The spanner drops a short way, swings and hangs safely by his knee.",
+  "cast": [
+   "Scaffolder1"
+  ],
+  "lipsync": false,
+  "reuse": false
+ },
+ {
+  "id": "S1_15",
+  "shot": "1.15",
+  "video": 1,
+  "at": "2:14",
+  "dur": 10,
+  "image_prompt": "A steel tube lying loose across a slightly sloping scaffold platform, not secured, the open edge ahead. Camera low on the boards.",
+  "motion_prompt": "A light vibration starts the tube rolling. It slowly gathers speed toward the edge as the camera follows it.",
+  "cast": [],
+  "lipsync": false,
+  "reuse": false
+ },
+ {
+  "id": "S1_16",
+  "shot": "1.16",
+  "video": 1,
+  "at": "2:26",
+  "dur": 10,
+  "image_prompt": "@Scaffolder1 on a scaffold platform beside a neat stack of tubes laid flat, parallel to the toe board, well back from the edge.",
+  "motion_prompt": "Scaffolder 1 places the last tube on the stack and ties the stack off with rope. Slow camera orbit.",
+  "cast": [
+   "Scaffolder1"
+  ],
+  "lipsync": false,
+  "reuse": false
+ },
+ {
+  "id": "S1_17",
+  "shot": "1.17",
+  "video": 1,
+  "at": "2:38",
+  "dur": 10,
+  "image_prompt": "Close-up details on a scaffold: a coupler resting on top of a ledger, a half-tightened fitting, a loose board clip, a pin lying on a transom.",
+  "motion_prompt": "Slow push-in on each loose item. Tiny vibrations make them wobble.",
+  "cast": [],
+  "lipsync": false,
+  "reuse": false
+ },
+ {
+  "id": "S1_18",
+  "shot": "1.18",
+  "video": 1,
+  "at": "2:52",
+  "dur": 10,
+  "image_prompt": "@Scaffolder1 on a clean scaffold platform holding a closed canvas fitting bag, a spanner in his other hand.",
+  "motion_prompt": "Scaffolder 1 drops the loose couplers and clips into the bag and closes it, fully tightens a fitting with the spanner, then looks around and down across the clear platform.",
+  "cast": [
+   "Scaffolder1"
+  ],
+  "lipsync": false,
+  "reuse": false
+ },
+ {
+  "id": "S1_19",
+  "shot": "1.19",
+  "video": 1,
+  "at": "3:06",
+  "dur": 10,
+  "image_prompt": "Ground level at the base of a scaffold: red-and-white barricade tape on posts with a blank warning sign. @NewEmployee walking toward it, the two green stripes on top of his helmet visible.",
+  "motion_prompt": "The new employee stops at the tape, looks up at the work above and walks around the barricade.",
+  "cast": [
+   "NewEmployee"
+  ],
+  "lipsync": false,
+  "reuse": false
+ },
+ {
+  "id": "S1_20",
+  "shot": "1.20",
+  "video": 1,
+  "at": "3:16",
+  "dur": 10,
+  "image_prompt": "The same extreme close-up as 1.1, but the coupler is now inside a closed fitting bag, behind a toe board, on a fully boarded platform.",
+  "motion_prompt": "A boot brushes past the bag. Nothing moves. Calm, steady light.",
+  "cast": [],
+  "lipsync": false,
+  "reuse": false
+ },
+ {
+  "id": "S1_21",
+  "shot": "1.21",
+  "video": 1,
+  "at": "3:28",
+  "dur": 10,
+  "image_prompt": "LIP-SYNC. @Supervisor facing camera at the base of the scaffold, with @Scaffolder1, @Scaffolder2 and @NewEmployee behind him on a scaffold lift, all in full PPE.",
+  "motion_prompt": "The supervisor speaks to camera. Slow push-in. The crew behind gives a small nod.",
+  "cast": [
+   "NewEmployee",
+   "Scaffolder1",
+   "Scaffolder2",
+   "Supervisor"
+  ],
+  "lipsync": true,
+  "reuse": false
+ },
+ {
+  "id": "S1_22",
+  "shot": "1.22",
+  "video": 1,
+  "at": "3:41",
+  "dur": 5,
+  "image_prompt": "Series end-card plate (reuse in all five videos): wide shot of a finished scaffold at sunrise, the crew standing on the top lift, clear sky for the logo.",
+  "motion_prompt": "Slow pull-out. Add the ALTRAD logo and sign-off text in the edit.",
+  "cast": [],
+  "lipsync": false,
+  "reuse": false
+ },
+ {
+  "id": "S2_1",
+  "shot": "2.1",
+  "video": 2,
+  "at": "0:00",
+  "dur": 10,
+  "image_prompt": "Wide shot of a tall independent tube-and-fitting scaffold tower with five fully boarded lifts inside a refinery pipe rack. A red internal ladder is on one side and an open, guarded hand-balling bay on the other. Five scaffolders in full PPE stand on alternate sides of the lifts: left, right, left, right.",
+  "motion_prompt": "One timber scaffold plank, held upright, travels up the tower hand to hand, one lift at a time, on a steady rhythm. Slow tilt up.",
+  "cast": [],
+  "lipsync": false,
+  "reuse": false
+ },
+ {
+  "id": "S2_2",
+  "shot": "2.2",
+  "video": 2,
+  "at": "0:12",
+  "dur": 5,
+  "image_prompt": "Title plate: the same tower in silhouette against a bright morning sky, empty space for the title.",
+  "motion_prompt": "Slow push-in.",
+  "cast": [],
+  "lipsync": false,
+  "reuse": false
+ },
+ {
+  "id": "S2_3a",
+  "shot": "2.3a",
+  "video": 2,
+  "at": "0:18",
+  "dur": 10,
+  "image_prompt": "LIP-SYNC. @Supervisor at the red-and-white barricade at the base of the tower, medium shot.",
+  "motion_prompt": "The supervisor gestures up at the tower and speaks to camera.",
+  "cast": [
+   "Supervisor"
+  ],
+  "lipsync": true,
+  "reuse": false
+ },
+ {
+  "id": "S2_3b",
+  "shot": "2.3b",
+  "video": 2,
+  "at": "0:28",
+  "dur": 10,
+  "image_prompt": "Low angle from the base of the tower: full boarding, top rails, mid rails and toe boards, the red ladder with gates, the hand-balling bay, and a gin wheel at the top lift.",
+  "motion_prompt": "Smooth tilt from the barricade at the bottom up to the gin wheel at the top. Labels are added in the edit.",
+  "cast": [],
+  "lipsync": false,
+  "reuse": false
+ },
+ {
+  "id": "S2_4",
+  "shot": "2.4",
+  "video": 2,
+  "at": "0:40",
+  "dur": 10,
+  "image_prompt": "Briefing at the base of the tower: @Supervisor beside a whiteboard showing a simple tower sketch with dots placed left, right, left, right, with @Scaffolder1, @Scaffolder2, @NewEmployee and another scaffolder in front of him.",
+  "motion_prompt": "The supervisor points at the dots. Each scaffolder points to his own dot, then they head for the red ladder and start climbing.",
+  "cast": [
+   "NewEmployee",
+   "Scaffolder1",
+   "Scaffolder2",
+   "Supervisor"
+  ],
+  "lipsync": false,
+  "reuse": false
+ },
+ {
+  "id": "S2_5",
+  "shot": "2.5",
+  "video": 2,
+  "at": "0:50",
+  "dur": 10,
+  "image_prompt": "At the base of the tower, @Scaffolder2 as ground feeder holds two tubes and a handful of clamps together. A scaffolder on lift 1 reaches down.",
+  "motion_prompt": "Scaffolder 2 pushes the bundle up. The receiver fumbles and the clamps slip out and fall back into the barricaded zone.",
+  "cast": [
+   "Scaffolder2"
+  ],
+  "lipsync": false,
+  "reuse": false
+ },
+ {
+  "id": "S2_6a",
+  "shot": "2.6a",
+  "video": 2,
+  "at": "1:02",
+  "dur": 10,
+  "image_prompt": "The ground feeder holding one timber plank upright, passing it to the scaffolder on lift 1.",
+  "motion_prompt": "The plank is passed upright from the ground to lift 1, then to lift 2. Next, a single tube is passed end first.",
+  "cast": [],
+  "lipsync": false,
+  "reuse": false
+ },
+ {
+  "id": "S2_6b",
+  "shot": "2.6b",
+  "video": 2,
+  "at": "1:12",
+  "dur": 10,
+  "image_prompt": "At the top lift, a gin wheel with a rope. One scaffolder holds the hauling rope and a second stands beside him watching. A closed green fittings bag hangs on the hook. Barricade visible below.",
+  "motion_prompt": "The first scaffolder hauls the bag up hand over hand while the second watches the load and the area below.",
+  "cast": [],
+  "lipsync": false,
+  "reuse": false
+ },
+ {
+  "id": "S2_7",
+  "shot": "2.7",
+  "video": 2,
+  "at": "1:20",
+  "dur": 5,
+  "image_prompt": "Extreme close-up of two pairs of gloved hands at a hand-over between two lifts, a plank between them.",
+  "motion_prompt": "The receiver only touches the plank. The giver lets go too early and the plank slips and drops out of frame.",
+  "cast": [],
+  "lipsync": false,
+  "reuse": false
+ },
+ {
+  "id": "S2_8a",
+  "shot": "2.8a",
+  "video": 2,
+  "at": "1:30",
+  "dur": 10,
+  "image_prompt": "Extreme close-up, silent: the giver's gloved hands holding a scaffold tube firmly, the receiver's gloved hands closing on it from above. Both faces focused, mouths closed.",
+  "motion_prompt": "Silent twist method: the receiver grips and gives a clear quarter twist. The tube visibly turns in the giver's hands. Only after he feels it turn do the giver's fingers open and release. Nobody speaks.",
+  "cast": [],
+  "lipsync": false,
+  "reuse": false
+ },
+ {
+  "id": "S2_8b",
+  "shot": "2.8b",
+  "video": 2,
+  "at": "1:40",
+  "dur": 10,
+  "image_prompt": "Medium shot of the tower with scaffolders on three lifts in zig-zag positions, a tube being passed.",
+  "motion_prompt": "The same silent twist hand-over repeats quickly at three lifts up the tower, full speed and rhythmic. No talking.",
+  "cast": [],
+  "lipsync": false,
+  "reuse": false
+ },
+ {
+  "id": "S2_9",
+  "shot": "2.9",
+  "video": 2,
+  "at": "1:52",
+  "dur": 10,
+  "image_prompt": "A site walkway running past the base of the tower with no protection fan. A worker in full PPE walks along it.",
+  "motion_prompt": "A small scaffold clip slips from lift 4 and bounces on the walkway beside the walking worker, who flinches.",
+  "cast": [],
+  "lipsync": false,
+  "reuse": false
+ },
+ {
+  "id": "S2_10",
+  "shot": "2.10",
+  "video": 2,
+  "at": "2:04",
+  "dur": 10,
+  "image_prompt": "The same tower with a boarded and sheeted protection fan projecting out over the walkway. The barricade keeps the ground clear.",
+  "motion_prompt": "The same clip falls from lift 4 and lands harmlessly on the fan. The walkway below stays safe.",
+  "cast": [],
+  "lipsync": false,
+  "reuse": false
+ },
+ {
+  "id": "S2_11",
+  "shot": "2.11",
+  "video": 2,
+  "at": "2:20",
+  "dur": 10,
+  "image_prompt": "Side-on view: two scaffolders on lifts 2 and 3 standing directly one above the other on the same side of the bay, passing a plank straight down. The upper man's hands are directly over the lower man's helmet.",
+  "motion_prompt": "They pass the plank vertically in a straight line. The dotted drop line is added in the edit.",
+  "cast": [],
+  "lipsync": false,
+  "reuse": false
+ },
+ {
+  "id": "S2_12",
+  "shot": "2.12",
+  "video": 2,
+  "at": "2:34",
+  "dur": 10,
+  "image_prompt": "Wide side-on shot of five scaffolders in zig-zag positions, alternating left and right on each lift, nobody directly above anyone else.",
+  "motion_prompt": "Material passes diagonally across the hand-balling bay from lift to lift. Slow push-in.",
+  "cast": [],
+  "lipsync": false,
+  "reuse": false
+ },
+ {
+  "id": "S2_13",
+  "shot": "2.13",
+  "video": 2,
+  "at": "2:52",
+  "dur": 10,
+  "image_prompt": "Planks coming down the tower one at a time, held upright. At the bottom, the ground feeder stands outside the drop line.",
+  "motion_prompt": "Each plank is lowered with the silent twist on every pass. The ground feeder steps in only when the plank is lowered to him, then takes it.",
+  "cast": [],
+  "lipsync": false,
+  "reuse": false
+ },
+ {
+  "id": "S2_14a",
+  "shot": "2.14a",
+  "video": 2,
+  "at": "3:10",
+  "dur": 5,
+  "image_prompt": "A worker stepping under the barricade tape at the base of the tower.",
+  "motion_prompt": "@Supervisor blows a whistle and every scaffolder freezes, holding his load.",
+  "cast": [
+   "Supervisor"
+  ],
+  "lipsync": false,
+  "reuse": false
+ },
+ {
+  "id": "S2_14b",
+  "shot": "2.14b",
+  "video": 2,
+  "at": "3:15",
+  "dur": 5,
+  "image_prompt": "Close-up of the giver's gloved hands on a tube at a hand-over.",
+  "motion_prompt": "The receiver's hands touch the tube but do not twist. The giver keeps his grip firm and does not release.",
+  "cast": [],
+  "lipsync": false,
+  "reuse": false
+ },
+ {
+  "id": "S2_14c",
+  "shot": "2.14c",
+  "video": 2,
+  "at": "3:20",
+  "dur": 5,
+  "image_prompt": "The tower with one scaffolder stepping away from his position.",
+  "motion_prompt": "The others pause, holding their loads, and wait until he is back in his spot.",
+  "cast": [],
+  "lipsync": false,
+  "reuse": false
+ },
+ {
+  "id": "S2_15",
+  "shot": "2.15",
+  "video": 2,
+  "at": "3:24",
+  "dur": 10,
+  "image_prompt": "Wide shot of the full chain from ground to lift 5: barricade up, scaffolders in zig-zag positions, a fittings bag on the gin wheel.",
+  "motion_prompt": "One plank rises with a silent twist at every lift while the fittings bag rises on the gin wheel rope. Camera cranes up with the plank.",
+  "cast": [],
+  "lipsync": false,
+  "reuse": false
+ },
+ {
+  "id": "S2_16",
+  "shot": "2.16",
+  "video": 2,
+  "at": "3:40",
+  "dur": 10,
+  "image_prompt": "LIP-SYNC. @Supervisor facing camera at the base of the tower, the crew in zig-zag positions behind him.",
+  "motion_prompt": "The supervisor speaks to camera. Slow push-in.",
+  "cast": [
+   "Supervisor"
+  ],
+  "lipsync": true,
+  "reuse": false
+ },
+ {
+  "id": "S2_17",
+  "shot": "2.17",
+  "video": 2,
+  "at": "3:55",
+  "dur": 5,
+  "image_prompt": "Reuse the series end-card plate (shot 1.22).",
+  "motion_prompt": "Add the ALTRAD logo and sign-off in the edit.",
+  "cast": [],
+  "lipsync": false,
+  "reuse": true
+ },
+ {
+  "id": "S3_1",
+  "shot": "3.1",
+  "video": 3,
+  "at": "0:00",
+  "dur": 10,
+  "image_prompt": "First-person POV of @NewEmployee: the front brim of a white helmet at the top of frame, gloved hands below. Stepping down from a site bus onto a gravel laydown area at a refinery in the morning, scaffolds ahead.",
+  "motion_prompt": "Handheld walking POV as he steps off the bus onto the gravel. Gentle head bob. A reversing vehicle passes in the distance.",
+  "cast": [
+   "NewEmployee"
+  ],
+  "lipsync": false,
+  "reuse": false
+ },
+ {
+  "id": "S3_2",
+  "shot": "3.2",
+  "video": 3,
+  "at": "0:12",
+  "dur": 5,
+  "image_prompt": "Title plate: a site walkway leading toward a scaffold, empty space for the title.",
+  "motion_prompt": "Slow forward glide along the walkway.",
+  "cast": [],
+  "lipsync": false,
+  "reuse": false
+ },
+ {
+  "id": "S3_3",
+  "shot": "3.3",
+  "video": 3,
+  "at": "0:18",
+  "dur": 10,
+  "image_prompt": "First-person POV walking across loose gravel near a scaffold base plate, stones underfoot.",
+  "motion_prompt": "Walking POV. One boot rolls on a stone and the camera jolts sideways, then steadies.",
+  "cast": [],
+  "lipsync": false,
+  "reuse": false
+ },
+ {
+  "id": "S3_4",
+  "shot": "3.4",
+  "video": 3,
+  "at": "0:28",
+  "dur": 10,
+  "image_prompt": "Third-person: @Scaffolder1 walking along a marked, compacted walkway. Nearby scaffold base plates sit level on sole boards on firm ground.",
+  "motion_prompt": "Scaffolder 1 walks with short, careful steps and keeps to the marked path. Camera tracks beside him.",
+  "cast": [
+   "Scaffolder1"
+  ],
+  "lipsync": false,
+  "reuse": false
+ },
+ {
+  "id": "S3_5",
+  "shot": "3.5",
+  "video": 3,
+  "at": "0:42",
+  "dur": 10,
+  "image_prompt": "First-person POV reaching a scaffold. On the ground across the access route lie two couplers, a clip and a short off-cut of tube.",
+  "motion_prompt": "Walking POV. The boot lands on the tube, which rolls, and the camera lurches mid-slip, then freezes.",
+  "cast": [],
+  "lipsync": false,
+  "reuse": false
+ },
+ {
+  "id": "S3_6",
+  "shot": "3.6",
+  "video": 3,
+  "at": "0:54",
+  "dur": 10,
+  "image_prompt": "@Scaffolder1 beside the scaffold, a material bin next to him, the couplers, clip and tube off-cut on the ground.",
+  "motion_prompt": "Scaffolder 1 picks up each item and drops it into the material bin. The route is clear.",
+  "cast": [
+   "Scaffolder1"
+  ],
+  "lipsync": false,
+  "reuse": false
+ },
+ {
+  "id": "S3_7",
+  "shot": "3.7",
+  "video": 3,
+  "at": "1:06",
+  "dur": 10,
+  "image_prompt": "First-person POV turning a corner around a scaffold. A tube end sticks out into the walkway at eye level.",
+  "motion_prompt": "POV turns the corner. The tube end comes up fast toward the lens and the camera ducks under it at the last moment.",
+  "cast": [],
+  "lipsync": false,
+  "reuse": false
+ },
+ {
+  "id": "S3_8",
+  "shot": "3.8",
+  "video": 3,
+  "at": "1:16",
+  "dur": 10,
+  "image_prompt": "@Scaffolder1 beside a tube end sticking into the walkway, holding a bright yellow tube end cap and a roll of hazard tape. A second tube sticks out at shin height.",
+  "motion_prompt": "Scaffolder 1 fits the end cap and wraps the tube end with hazard tape, then caps and tapes the shin-height tube too.",
+  "cast": [
+   "Scaffolder1"
+  ],
+  "lipsync": false,
+  "reuse": false
+ },
+ {
+  "id": "S3_9",
+  "shot": "3.9",
+  "video": 3,
+  "at": "1:30",
+  "dur": 10,
+  "image_prompt": "First-person POV stepping onto a scaffold platform. A board end overhangs past its support and a transom sticks out into the walking area.",
+  "motion_prompt": "POV steps on the overhanging board end, which tips up like a seesaw. The camera drops, then freezes.",
+  "cast": [],
+  "lipsync": false,
+  "reuse": false
+ },
+ {
+  "id": "S3_10",
+  "shot": "3.10",
+  "video": 3,
+  "at": "1:42",
+  "dur": 10,
+  "image_prompt": "@Scaffolder1 on the same platform, kneeling beside the overhanging board and the extended transom.",
+  "motion_prompt": "Scaffolder 1 moves the board so it sits properly on its supports with the correct overhang, then sets the transom back inside the scaffold line. The walking area is clear.",
+  "cast": [
+   "Scaffolder1"
+  ],
+  "lipsync": false,
+  "reuse": false
+ },
+ {
+  "id": "S3_11",
+  "shot": "3.11",
+  "video": 3,
+  "at": "1:56",
+  "dur": 10,
+  "image_prompt": "First-person POV arriving on a messy scaffold work platform: tube off-cuts, empty bags, a coil of rope, rags, a water bottle and a puddle near the ladder.",
+  "motion_prompt": "POV walks onto the platform and stops still, looking slowly across the mess.",
+  "cast": [],
+  "lipsync": false,
+  "reuse": false
+ },
+ {
+  "id": "S3_12",
+  "shot": "3.12",
+  "video": 3,
+  "at": "2:08",
+  "dur": 10,
+  "image_prompt": "The same messy platform with @Scaffolder1, @Scaffolder2 and @NewEmployee working on it.",
+  "motion_prompt": "Time-lapse: the crew clears the platform fast. Rubbish goes in the waste bag, materials are stacked away from the edges, ropes are coiled and hung, and the spill is wiped.",
+  "cast": [
+   "NewEmployee",
+   "Scaffolder1",
+   "Scaffolder2"
+  ],
+  "lipsync": false,
+  "reuse": false
+ },
+ {
+  "id": "S3_13",
+  "shot": "3.13",
+  "video": 3,
+  "at": "2:22",
+  "dur": 5,
+  "image_prompt": "First-person POV on a clean, clear scaffold platform in bright light.",
+  "motion_prompt": "POV takes a final calm step forward onto the clean platform.",
+  "cast": [],
+  "lipsync": false,
+  "reuse": false
+ },
+ {
+  "id": "S3_14",
+  "shot": "3.14",
+  "video": 3,
+  "at": "2:28",
+  "dur": 0,
+  "image_prompt": "Recap montage: reuse the good shots 3.4, 3.6, 3.8, 3.10 and 3.12. No new generation.",
+  "motion_prompt": "Ticks are added in the edit.",
+  "cast": [],
+  "lipsync": false,
+  "reuse": true
+ },
+ {
+  "id": "S3_15",
+  "shot": "3.15",
+  "video": 3,
+  "at": "2:42",
+  "dur": 10,
+  "image_prompt": "LIP-SYNC. Slightly high angle: @Supervisor and @NewEmployee on the clean platform, with the two green stripes on top of the new employee's helmet clearly visible.",
+  "motion_prompt": "The supervisor taps the top of the new employee's helmet by the green stripes and speaks to him. The new employee smiles.",
+  "cast": [
+   "NewEmployee",
+   "Supervisor"
+  ],
+  "lipsync": true,
+  "reuse": false
+ },
+ {
+  "id": "S3_16",
+  "shot": "3.16",
+  "video": 3,
+  "at": "2:55",
+  "dur": 10,
+  "image_prompt": "LIP-SYNC. @Supervisor facing camera on the platform.",
+  "motion_prompt": "The supervisor speaks to camera. Slow push-in.",
+  "cast": [
+   "Supervisor"
+  ],
+  "lipsync": true,
+  "reuse": false
+ },
+ {
+  "id": "S3_17",
+  "shot": "3.17",
+  "video": 3,
+  "at": "3:05",
+  "dur": 5,
+  "image_prompt": "Reuse the series end-card plate (shot 1.22).",
+  "motion_prompt": "Add the ALTRAD logo and sign-off in the edit.",
+  "cast": [],
+  "lipsync": false,
+  "reuse": true
+ },
+ {
+  "id": "S4_1",
+  "shot": "4.1",
+  "video": 4,
+  "at": "0:00",
+  "dur": 10,
+  "image_prompt": "A tall access scaffold on a process unit. @Scaffolder2 and @NewEmployee work on the top lift. Below them, a ladder landing is stacked with scaffold boards, a bag of fittings, a coil of rope and a toolbox, beside the ladder hole.",
+  "motion_prompt": "Slow tilt down from the two men working at the top to the cluttered landing below. Calm work atmosphere.",
+  "cast": [
+   "NewEmployee",
+   "Scaffolder2"
+  ],
+  "lipsync": false,
+  "reuse": false
+ },
+ {
+  "id": "S4_2",
+  "shot": "4.2",
+  "video": 4,
+  "at": "0:10",
+  "dur": 5,
+  "image_prompt": "A red rotating emergency beacon on a pole at the plant, with workers in the background.",
+  "motion_prompt": "The beacon flashes and rotates. The workers stop and look up.",
+  "cast": [],
+  "lipsync": false,
+  "reuse": false
+ },
+ {
+  "id": "S4_3a",
+  "shot": "4.3a",
+  "video": 4,
+  "at": "0:16",
+  "dur": 10,
+  "image_prompt": "Handheld view at the ladder landing: @Scaffolder2 and @NewEmployee climbing down fast and arriving at the cluttered landing.",
+  "motion_prompt": "Tense handheld. The new employee's foot catches in the rope and he stumbles. Scaffolder 2 has to climb over the boards.",
+  "cast": [
+   "NewEmployee",
+   "Scaffolder2"
+  ],
+  "lipsync": false,
+  "reuse": false
+ },
+ {
+  "id": "S4_3b",
+  "shot": "4.3b",
+  "video": 4,
+  "at": "0:24",
+  "dur": 8,
+  "image_prompt": "Close-up of the fittings bag on the cluttered landing, right beside the open ladder hole.",
+  "motion_prompt": "Knocked by a boot, the bag tips toward the ladder hole. The men struggle to get past.",
+  "cast": [],
+  "lipsync": false,
+  "reuse": false
+ },
+ {
+  "id": "S4_4",
+  "shot": "4.4",
+  "video": 4,
+  "at": "0:32",
+  "dur": 5,
+  "image_prompt": "@NewEmployee stuck on the landing, one foot caught in the rope, the ladder hole beside him.",
+  "motion_prompt": "Everything holds completely still, like a freeze-frame. The black-and-white look is added in the edit.",
+  "cast": [
+   "NewEmployee"
+  ],
+  "lipsync": false,
+  "reuse": false
+ },
+ {
+  "id": "S4_5",
+  "shot": "4.5",
+  "video": 4,
+  "at": "0:36",
+  "dur": 10,
+  "image_prompt": "LIP-SYNC. The same frozen landing scene with @Supervisor walking into it.",
+  "motion_prompt": "The supervisor walks in among the frozen figures, looks at the pile on the landing and speaks. Everyone else stays frozen. Keep the supervisor in colour in the edit and grade the rest black and white.",
+  "cast": [
+   "Supervisor"
+  ],
+  "lipsync": true,
+  "reuse": false
+ },
+ {
+  "id": "S4_6",
+  "shot": "4.6",
+  "video": 4,
+  "at": "0:46",
+  "dur": 5,
+  "image_prompt": "Title plate: the scaffold ladder and landing in low light, empty space for the title.",
+  "motion_prompt": "Slow push-in toward the landing.",
+  "cast": [],
+  "lipsync": false,
+  "reuse": false
+ },
+ {
+  "id": "S4_7",
+  "shot": "4.7",
+  "video": 4,
+  "at": "0:52",
+  "dur": 10,
+  "image_prompt": "LIP-SYNC. @Supervisor on the cluttered landing beside the boards, the fittings bag and the coiled rope.",
+  "motion_prompt": "The supervisor points to each item in turn as he speaks. Red outlines are added in the edit.",
+  "cast": [
+   "Supervisor"
+  ],
+  "lipsync": true,
+  "reuse": false
+ },
+ {
+  "id": "S4_8",
+  "shot": "4.8",
+  "video": 4,
+  "at": "1:10",
+  "dur": 5,
+  "image_prompt": "Clean top-down view of a scaffold landing: the ladder hole, the boards and the route to the working platform, with the stored items lying in the path.",
+  "motion_prompt": "Static, with a slight push-in. The green clear path is added in the edit.",
+  "cast": [],
+  "lipsync": false,
+  "reuse": false
+ },
+ {
+  "id": "S4_9",
+  "shot": "4.9",
+  "video": 4,
+  "at": "1:22",
+  "dur": 0,
+  "image_prompt": "Rewind: play shots 4.1 to 4.3 backward in the edit. No new generation.",
+  "motion_prompt": "Tape-rewind effect in the edit.",
+  "cast": [],
+  "lipsync": false,
+  "reuse": true
+ },
+ {
+  "id": "S4_10",
+  "shot": "4.10",
+  "video": 4,
+  "at": "1:28",
+  "dur": 10,
+  "image_prompt": "Start of shift: @Scaffolder1 carrying scaffold boards and a fittings bag up to the working platform, past an empty, clear landing.",
+  "motion_prompt": "Scaffolder 1 walks past the landing and places the boards and the bag in a designated storage area on the working platform, stacked and secured away from the access route.",
+  "cast": [
+   "Scaffolder1"
+  ],
+  "lipsync": false,
+  "reuse": false
+ },
+ {
+  "id": "S4_11",
+  "shot": "4.11",
+  "video": 4,
+  "at": "1:44",
+  "dur": 10,
+  "image_prompt": "@Scaffolder1 standing on a clear ladder landing, the ladder gate beside him.",
+  "motion_prompt": "Scaffolder 1 looks around the landing, swings the ladder gate shut, checks that it closes properly and gives a thumbs up.",
+  "cast": [
+   "Scaffolder1"
+  ],
+  "lipsync": false,
+  "reuse": false
+ },
+ {
+  "id": "S4_12",
+  "shot": "4.12",
+  "video": 4,
+  "at": "1:58",
+  "dur": 5,
+  "image_prompt": "@Supervisor at the scaffold access point, holding up the scaffold tag at the base of the ladder.",
+  "motion_prompt": "The supervisor taps the tag and looks to camera. The tag details are added in the edit.",
+  "cast": [
+   "Supervisor"
+  ],
+  "lipsync": false,
+  "reuse": false
+ },
+ {
+  "id": "S4_13",
+  "shot": "4.13",
+  "video": 4,
+  "at": "2:08",
+  "dur": 5,
+  "image_prompt": "Reuse shot 4.2 (beacon).",
+  "motion_prompt": "—",
+  "cast": [],
+  "lipsync": false,
+  "reuse": true
+ },
+ {
+  "id": "S4_14",
+  "shot": "4.14",
+  "video": 4,
+  "at": "2:12",
+  "dur": 10,
+  "image_prompt": "@Scaffolder2 and @NewEmployee on the ladder above a clear landing.",
+  "motion_prompt": "They climb down steadily with three points of contact, one man on the ladder at a time. They cross the clear landing and reach the ground. Calm.",
+  "cast": [
+   "NewEmployee",
+   "Scaffolder2"
+  ],
+  "lipsync": false,
+  "reuse": false
+ },
+ {
+  "id": "S4_15",
+  "shot": "4.15",
+  "video": 4,
+  "at": "2:26",
+  "dur": 0,
+  "image_prompt": "Split screen in the edit: shot 4.4 next to the end of shot 4.14. No new generation.",
+  "motion_prompt": "Timers are added in the edit.",
+  "cast": [],
+  "lipsync": false,
+  "reuse": true
+ },
+ {
+  "id": "S4_16a",
+  "shot": "4.16a",
+  "video": 4,
+  "at": "2:40",
+  "dur": 5,
+  "image_prompt": "LIP-SYNC. @NewEmployee at the muster point, catching his breath, looking back up at the scaffold.",
+  "motion_prompt": "The new employee speaks his line.",
+  "cast": [
+   "NewEmployee"
+  ],
+  "lipsync": true,
+  "reuse": false
+ },
+ {
+  "id": "S4_16b",
+  "shot": "4.16b",
+  "video": 4,
+  "at": "2:45",
+  "dur": 5,
+  "image_prompt": "LIP-SYNC. @Supervisor beside the new employee at the muster point.",
+  "motion_prompt": "The supervisor answers him and puts a hand on his shoulder.",
+  "cast": [
+   "Supervisor"
+  ],
+  "lipsync": true,
+  "reuse": false
+ },
+ {
+  "id": "S4_17",
+  "shot": "4.17",
+  "video": 4,
+  "at": "2:50",
+  "dur": 5,
+  "image_prompt": "Reuse the series end-card plate (shot 1.22).",
+  "motion_prompt": "Add the ALTRAD logo and sign-off in the edit.",
+  "cast": [],
+  "lipsync": false,
+  "reuse": true
+ },
+ {
+  "id": "S5_1",
+  "shot": "5.1",
+  "video": 5,
+  "at": "0:00",
+  "dur": 10,
+  "image_prompt": "Dawn at the site gate, then a clean locker room. @Scaffolder1 in his red FR coverall standing at an open locker, with his helmet, harness, gas monitor and escape hood inside.",
+  "motion_prompt": "Slow, deliberate close-ups like an athlete preparing. Scaffolder 1 opens the locker door and looks at his kit.",
+  "cast": [
+   "Scaffolder1"
+  ],
+  "lipsync": false,
+  "reuse": false
+ },
+ {
+  "id": "S5_2",
+  "shot": "5.2",
+  "video": 5,
+  "at": "0:10",
+  "dur": 5,
+  "image_prompt": "Title plate: the open locker with the kit lined up neatly, empty space for the title.",
+  "motion_prompt": "Slow push-in.",
+  "cast": [],
+  "lipsync": false,
+  "reuse": false
+ },
+ {
+  "id": "S5_3",
+  "shot": "5.3",
+  "video": 5,
+  "at": "0:16",
+  "dur": 0,
+  "image_prompt": "Checklist graphic made in the edit. No generation.",
+  "motion_prompt": "—",
+  "cast": [],
+  "lipsync": false,
+  "reuse": true
+ },
+ {
+  "id": "S5_4a",
+  "shot": "5.4a",
+  "video": 5,
+  "at": "0:24",
+  "dur": 10,
+  "image_prompt": "Close-up of @Scaffolder1's hands holding his white safety helmet and turning it over to check the shell and the chin strap. Safety glasses and gloves are on the bench.",
+  "motion_prompt": "Scaffolder 1 inspects the helmet, puts it on and fastens the chin strap under his chin (close-up of the buckle clicking).",
+  "cast": [
+   "Scaffolder1"
+  ],
+  "lipsync": false,
+  "reuse": false
+ },
+ {
+  "id": "S5_4b",
+  "shot": "5.4b",
+  "video": 5,
+  "at": "0:34",
+  "dur": 8,
+  "image_prompt": "@Scaffolder1 putting on safety glasses and gloves, his boots laced, the coverall zipped.",
+  "motion_prompt": "Quick beats: glasses on, gloves pulled on, coverall zip up, boot lace pulled tight.",
+  "cast": [
+   "Scaffolder1"
+  ],
+  "lipsync": false,
+  "reuse": false
+ },
+ {
+  "id": "S5_5a",
+  "shot": "5.5a",
+  "video": 5,
+  "at": "0:42",
+  "dur": 12,
+  "image_prompt": "@Scaffolder1 holding his full body harness, checking the webbing, stitching, buckles and inspection tag.",
+  "motion_prompt": "Scaffolder 1 runs his fingers along the webbing and checks the tag, then steps into the harness and tightens the leg and chest straps.",
+  "cast": [
+   "Scaffolder1"
+  ],
+  "lipsync": false,
+  "reuse": false
+ },
+ {
+  "id": "S5_5b",
+  "shot": "5.5b",
+  "video": 5,
+  "at": "0:54",
+  "dur": 12,
+  "image_prompt": "@Supervisor doing a buddy check on @Scaffolder1's harness, then a close-up of a self-retracting lifeline (SRL) in Scaffolder 1's hand.",
+  "motion_prompt": "The supervisor tugs the harness straps and nods. Scaffolder 1 pulls the SRL line out sharply and it locks.",
+  "cast": [
+   "Scaffolder1",
+   "Supervisor"
+  ],
+  "lipsync": false,
+  "reuse": false
+ },
+ {
+  "id": "S5_6a",
+  "shot": "5.6a",
+  "video": 5,
+  "at": "1:06",
+  "dur": 8,
+  "image_prompt": "Close-up of @Scaffolder1 holding a black-and-yellow multi-gas monitor (Honeywell BW Flex4 type).",
+  "motion_prompt": "He switches it on, the self-test runs and a green light blinks. He clips it at his shoulder, near his face.",
+  "cast": [
+   "Scaffolder1"
+  ],
+  "lipsync": false,
+  "reuse": false
+ },
+ {
+  "id": "S5_6b",
+  "shot": "5.6b",
+  "video": 5,
+  "at": "1:14",
+  "dur": 8,
+  "image_prompt": "Close-up of @Scaffolder1 holding an escape hood pouch, black with a yellow top (Dräger PARAT type).",
+  "motion_prompt": "He checks the seal and clips the pouch to his belt at the waist, where either hand can reach it.",
+  "cast": [
+   "Scaffolder1"
+  ],
+  "lipsync": false,
+  "reuse": false
+ },
+ {
+  "id": "S5_7",
+  "shot": "5.7",
+  "video": 5,
+  "at": "1:22",
+  "dur": 10,
+  "image_prompt": "@Scaffolder1 fastening his tool belt, with a spanner, a podger and a level beside him.",
+  "motion_prompt": "He clips each tool to a coiled tool lanyard on the belt. Cut to the falling spanner from Video 1 (shot 1.13) in the edit.",
+  "cast": [
+   "Scaffolder1"
+  ],
+  "lipsync": false,
+  "reuse": false
+ },
+ {
+  "id": "S5_8",
+  "shot": "5.8",
+  "video": 5,
+  "at": "1:36",
+  "dur": 5,
+  "image_prompt": "Hero shot: @Scaffolder1 in complete PPE, framed head to toe.",
+  "motion_prompt": "Slow 180-degree orbit around him.",
+  "cast": [
+   "Scaffolder1"
+  ],
+  "lipsync": false,
+  "reuse": false
+ },
+ {
+  "id": "S5_9",
+  "shot": "5.9",
+  "video": 5,
+  "at": "1:40",
+  "dur": 5,
+  "image_prompt": "A supervisor station at the site entry point: a small desk under a shade, a supervisor in full PPE, a short queue of scaffolders.",
+  "motion_prompt": "Slow push-in toward the desk.",
+  "cast": [],
+  "lipsync": false,
+  "reuse": false
+ },
+ {
+  "id": "S5_10a",
+  "shot": "5.10a",
+  "video": 5,
+  "at": "1:46",
+  "dur": 10,
+  "image_prompt": "@Scaffolder1 at the supervisor station, holding out a blank ID card (RLIC card) to the supervisor.",
+  "motion_prompt": "The supervisor takes the card, checks it, nods and hands it back.",
+  "cast": [
+   "Scaffolder1"
+  ],
+  "lipsync": false,
+  "reuse": false
+ },
+ {
+  "id": "S5_10b",
+  "shot": "5.10b",
+  "video": 5,
+  "at": "1:58",
+  "dur": 10,
+  "image_prompt": "Close-up of a blank scaffolding competency card in @Scaffolder1's gloved hand.",
+  "motion_prompt": "Slow push-in on the card. The level and expiry date are added in the edit.",
+  "cast": [
+   "Scaffolder1"
+  ],
+  "lipsync": false,
+  "reuse": false
+ },
+ {
+  "id": "S5_11",
+  "shot": "5.11",
+  "video": 5,
+  "at": "2:10",
+  "dur": 10,
+  "image_prompt": "A gin wheel rigged at the top of a scaffold. @Scaffolder1 showing a blank gin wheel card to the supervisor at the base.",
+  "motion_prompt": "Scaffolder 1 shows the card, the supervisor nods, and Scaffolder 1 takes hold of the hoist rope.",
+  "cast": [
+   "Scaffolder1"
+  ],
+  "lipsync": false,
+  "reuse": false
+ },
+ {
+  "id": "S5_10c",
+  "shot": "5.10c",
+  "video": 5,
+  "at": "2:22",
+  "dur": 10,
+  "image_prompt": "@Scaffolder1 showing a blank training card to the supervisor at the station.",
+  "motion_prompt": "The supervisor checks it and nods.",
+  "cast": [
+   "Scaffolder1"
+  ],
+  "lipsync": false,
+  "reuse": false
+ },
+ {
+  "id": "S5_12",
+  "shot": "5.12",
+  "video": 5,
+  "at": "2:32",
+  "dur": 5,
+  "image_prompt": "The supervisor at the station giving a thumbs up.",
+  "motion_prompt": "He nods and waves Scaffolder 1 through.",
+  "cast": [],
+  "lipsync": false,
+  "reuse": false
+ },
+ {
+  "id": "S5_13",
+  "shot": "5.13",
+  "video": 5,
+  "at": "2:36",
+  "dur": 10,
+  "image_prompt": "High angle looking down on @NewEmployee's helmet: two green stripes on the top of the white helmet only, and no green anywhere else. @Scaffolder1 and @Supervisor stand in front of him.",
+  "motion_prompt": "The new employee arrives at the station. Scaffolder 1 and the supervisor greet him with a handshake.",
+  "cast": [
+   "NewEmployee",
+   "Scaffolder1",
+   "Supervisor"
+  ],
+  "lipsync": false,
+  "reuse": false
+ },
+ {
+  "id": "S5_14a",
+  "shot": "5.14a",
+  "video": 5,
+  "at": "2:46",
+  "dur": 12,
+  "image_prompt": "@Scaffolder1 and @NewEmployee on a site walkway beside a red-and-white barricade.",
+  "motion_prompt": "Scaffolder 1 shows the new employee the walkway and points out the barricade.",
+  "cast": [
+   "NewEmployee",
+   "Scaffolder1"
+  ],
+  "lipsync": false,
+  "reuse": false
+ },
+ {
+  "id": "S5_14b",
+  "shot": "5.14b",
+  "video": 5,
+  "at": "2:58",
+  "dur": 14,
+  "image_prompt": "@Scaffolder1 and @NewEmployee at the base of a scaffold holding a tube between them.",
+  "motion_prompt": "Scaffolder 1 demonstrates the silent twist hand-over with no talking, then checks the fit of the new employee's harness straps. The new employee nods (LIP-SYNC for \"Got it.\").",
+  "cast": [
+   "NewEmployee",
+   "Scaffolder1"
+  ],
+  "lipsync": true,
+  "reuse": false
+ },
+ {
+  "id": "S5_15",
+  "shot": "5.15",
+  "video": 5,
+  "at": "3:12",
+  "dur": 10,
+  "image_prompt": "At the supervisor station: @Scaffolder2 in full PPE except no tool lanyard, his tools loose in his belt, holding out a card.",
+  "motion_prompt": "The supervisor stops him and points at his belt and his card. Scaffolder 2 steps aside to sort it out.",
+  "cast": [
+   "Scaffolder2"
+  ],
+  "lipsync": false,
+  "reuse": false
+ },
+ {
+  "id": "S5_16",
+  "shot": "5.16",
+  "video": 5,
+  "at": "3:24",
+  "dur": 10,
+  "image_prompt": "Wide shot from behind: @Supervisor, @Scaffolder1, @Scaffolder2 and @NewEmployee in full PPE walking together toward a tall scaffold at sunrise.",
+  "motion_prompt": "They walk out together as the sun rises. Slow crane up.",
+  "cast": [
+   "NewEmployee",
+   "Scaffolder1",
+   "Scaffolder2",
+   "Supervisor"
+  ],
+  "lipsync": false,
+  "reuse": false
+ },
+ {
+  "id": "S5_17",
+  "shot": "5.17",
+  "video": 5,
+  "at": "3:34",
+  "dur": 7,
+  "image_prompt": "LIP-SYNC. @Supervisor facing camera, the crew behind him.",
+  "motion_prompt": "The supervisor speaks to camera. Slow push-in.",
+  "cast": [
+   "Supervisor"
+  ],
+  "lipsync": true,
+  "reuse": false
+ },
+ {
+  "id": "S5_18",
+  "shot": "5.18",
+  "video": 5,
+  "at": "3:41",
+  "dur": 5,
+  "image_prompt": "Reuse the series end-card plate (shot 1.22).",
+  "motion_prompt": "Add the ALTRAD logo and sign-off in the edit.",
+  "cast": [],
+  "lipsync": false,
+  "reuse": true
+ }
+]
