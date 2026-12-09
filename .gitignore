@@ -6,3 +6,4 @@
 final/**/*.mp4
 .claude/tools/__pycache__/
 .claude/tools/adapters/__pycache__/
+剪辑/*.wav
