@@ -1,15 +1,16 @@
 {
- "voice": "TBD: Indian English male, confident, clear (user 2026-12-09). Arthur preset rejected (not Indian).",
+ "voice": "Seed Audio, cloned from voice_B (job 7a556dbf-84b6-4203-9e6c-bb4b7530e5b5) via audio_references; Indian English male, confident, clear",
  "lines_file": "脚本/台词.json (index = line number)",
  "done": {
   "0": "剪辑/vo_test_v1.wav (Arthur, obsolete)",
   "11": "剪辑/vo_arthur_11.wav (obsolete)",
   "12": "剪辑/vo_arthur_12.wav (obsolete)"
  },
- "submitted": {},
+ "submitted": {
+  "0": "4f380661-e782-449f-a990-26c0c0d93713",
+  "1": "092afb1b-859b-4c72-9b87-db35b81ed098"
+ },
  "todo_video1": [
-  0,
-  1,
   2,
   3,
   4,
