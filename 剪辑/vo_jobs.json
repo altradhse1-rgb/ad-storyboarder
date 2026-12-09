@@ -3,8 +3,6 @@
  "lines_file": "脚本/台词.json (index = line number)",
  "done": {
   "0": "剪辑/vo_v1_L00.wav",
-  "11": "剪辑/vo_arthur_11.wav (obsolete)",
-  "12": "剪辑/vo_arthur_12.wav (obsolete)",
   "1": "剪辑/vo_v1_L01.wav",
   "2": "剪辑/vo_v1_L02.wav",
   "4": "剪辑/vo_v1_L04.wav",
@@ -12,13 +10,19 @@
   "5": "剪辑/vo_v1_L05.wav",
   "6": "剪辑/vo_v1_L06.wav",
   "7": "剪辑/vo_v1_L07.wav",
-  "8": "剪辑/vo_v1_L08.wav"
+  "8": "剪辑/vo_v1_L08.wav",
+  "9": "剪辑/vo_v1_L09.wav",
+  "10": "剪辑/vo_v1_L10.wav"
  },
  "submitted": {
-  "9": "601ec5e1-b9f5-45c5-ae8b-8e88a883774a",
-  "10": "fc579863-0516-49df-a00b-4bb99a9a0e56"
+  "11": "e3f0253e-daf4-4684-a3fe-af7529d033e0",
+  "12": "d9606296-5910-402e-873a-e6a73b5b4bf5"
  },
- "todo_video1": [
+ "voice_tests": {
+  "201 described voice A": "a4eeea17-c5ee-4ac8-ad12-c785c497b178",
+  "202 described voice B": "7a556dbf-84b6-4203-9e6c-bb4b7530e5b5"
+ },
+ "todo": [
   11,
   12,
   13,
@@ -26,10 +30,69 @@
   15,
   16,
   17,
-  18
+  18,
+  19,
+  20,
+  21,
+  22,
+  23,
+  24,
+  25,
+  26,
+  27,
+  28,
+  29,
+  30,
+  31,
+  32,
+  33,
+  34,
+  35,
+  36,
+  37,
+  38,
+  39,
+  40,
+  41,
+  42,
+  43,
+  44,
+  45,
+  46,
+  47,
+  48,
+  49,
+  50,
+  51,
+  52,
+  53,
+  54,
+  55,
+  56,
+  57,
+  58,
+  59,
+  60,
+  61,
+  62,
+  63,
+  64,
+  65,
+  66,
+  67,
+  68,
+  69,
+  70,
+  71,
+  72,
+  73,
+  74,
+  75,
+  76,
+  77
  ],
- "voice_tests": {
-  "201 described voice A": "a4eeea17-c5ee-4ac8-ad12-c785c497b178",
-  "202 described voice B": "7a556dbf-84b6-4203-9e6c-bb4b7530e5b5"
+ "obsolete": {
+  "11": "剪辑/vo_arthur_11.wav (obsolete)",
+  "12": "剪辑/vo_arthur_12.wav (obsolete)"
  }
 }
