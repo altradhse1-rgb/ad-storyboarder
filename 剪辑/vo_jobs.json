@@ -77,20 +77,16 @@
   "72": "剪辑/vo_v5_L11.wav",
   "73": "剪辑/vo_v5_L12.wav",
   "74": "剪辑/vo_v5_L13.wav",
-  "75": "剪辑/vo_v5_L14.wav"
+  "75": "剪辑/vo_v5_L14.wav",
+  "76": "剪辑/vo_v5_L15.wav",
+  "77": "剪辑/vo_v5_L16.wav"
  },
- "submitted": {
-  "76": "748c4d0c-2df4-429a-b3d2-9db168feff91",
-  "77": "8d478af7-010f-4680-8d2d-76fdeb8e3267"
- },
+ "submitted": {},
  "voice_tests": {
   "201 described voice A": "a4eeea17-c5ee-4ac8-ad12-c785c497b178",
   "202 described voice B": "7a556dbf-84b6-4203-9e6c-bb4b7530e5b5"
  },
- "todo": [
-  76,
-  77
- ],
+ "todo": [],
  "obsolete": {
   "11": "剪辑/vo_arthur_11.wav (obsolete)",
   "12": "剪辑/vo_arthur_12.wav (obsolete)"
