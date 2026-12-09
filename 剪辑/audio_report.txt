@@ -1,0 +1,5 @@
+   5.44s voice vo_v1_L00.wav                gain  +2.2 dB dur 6.4  
+  12.07s voice vo_v1_L01.wav                gain  +1.2 dB dur 7.26  
+  29.09s voice vo_v1_L02.wav                gain  +0.3 dB dur 12.8  
+  42.10s voice vo_v1_L03.wav                gain  +0.4 dB dur 10.1  
+  52.76s voice vo_v1_L04.wav                gain  +0.6 dB dur 19.38  
