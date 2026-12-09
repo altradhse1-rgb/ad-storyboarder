@@ -5,15 +5,15 @@
   "0": "剪辑/vo_v1_L00.wav",
   "11": "剪辑/vo_arthur_11.wav (obsolete)",
   "12": "剪辑/vo_arthur_12.wav (obsolete)",
-  "1": "剪辑/vo_v1_L01.wav"
+  "1": "剪辑/vo_v1_L01.wav",
+  "2": "剪辑/vo_v1_L02.wav",
+  "4": "剪辑/vo_v1_L04.wav"
  },
  "submitted": {
-  "2": "e46e60cc-2150-4973-a03e-f6cd658c7413",
-  "4": "db5ec60b-1193-4127-86ca-2e7150a1b57b"
+  "3": "b1d7b4fc-d099-4f0b-ab67-624fd054b3ef",
+  "5": "74165526-dad8-419f-9bfa-7fce5e9e3d5d"
  },
  "todo_video1": [
-  3,
-  5,
   6,
   7,
   8,
