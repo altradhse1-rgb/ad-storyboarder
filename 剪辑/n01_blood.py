@@ -95,14 +95,14 @@ def drips(t):
 
 # ---------------------------------------------------------------- the wipe
 WIPE0, WIPE1 = 1.60, 2.35
-RAG_RX, RAG_RY = 560, 600                               # rag silhouette (full-res px)
+RAG_RX, RAG_RY = 560, 650                               # rag silhouette (full-res px)
 def rag_centre(t):
     p = ease((t - WIPE0) / (WIPE1 - WIPE0))
     return -RAG_RX - 160 + p * (W + 2 * RAG_RX + 320), H * (0.58 - 0.14 * math.sin(p * math.pi))   # slight arc
 
 # smear left behind: streaks along the wipe direction (stretched in x), ragged
 _s = noise(10, (h, w), seed=3)
-SMEAR = ndi.gaussian_filter(_s, (2.5, 60)); SMEAR = (SMEAR - SMEAR.min()) / (SMEAR.max() - SMEAR.min())
+SMEAR = ndi.gaussian_filter(_s, (7, 80)); SMEAR = (SMEAR - SMEAR.min()) / (SMEAR.max() - SMEAR.min())
 SMEAR = np.clip((SMEAR - 0.35) / 0.65, 0, 1) ** 1.4
 EDGE_N = noise(30, seed=4)
 
@@ -121,7 +121,7 @@ def lens_thickness(t):
             swept = np.maximum(swept, sm(1.0, 0.82, d))
         fade = 1 - 0.85 * ease((t - WIPE1) / 2.6)        # smear slides down and thins
         band_edge = ndi.gaussian_filter(swept * (1 - swept) * 4, 4)              # rim of the swept band: the blood the rag dragged
-        smear = (0.025 + 0.14 * SMEAR) * fade + band_edge * 0.22 * (0.3 + EDGE_N) * (1 - 0.6 * ease((t - WIPE1) / 2.6))
+        smear = (0.02 + 0.08 * SMEAR) * fade + band_edge * 0.22 * (0.3 + EDGE_N) * (1 - 0.6 * ease((t - WIPE1) / 2.6))
         T = T * (1 - swept) + smear * swept
         T = T * (1 - (1 - swept) * 0.45 * ease((t - WIPE1) / 3.0))   # what the rag missed thins a little as it runs
     return T
