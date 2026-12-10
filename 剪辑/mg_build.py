@@ -17,7 +17,17 @@ RED = (226, 0, 26); INK = (28, 28, 32)
 ROLE = {'SUPERVISOR': ('main_front.png', 'main_side.png', RED, 'SUPERVISOR'),
         'NEW EMPLOYEE': ('配色/front_yellow.png', '配色/side_yellow.png', (245, 190, 0), 'NEW EMPLOYEE'),
         'PA': (None, None, (40, 120, 220), 'SITE PA')}
-EXTRA3D = [J('生成/clips/V1_C04.mp4')]
+def extra3d(n):
+    # accepted 3D clips for video n, in order; V1 C01-C03 already live in the V1 prefix edit
+    import glob
+    out = []
+    for js in sorted(glob.glob(J('生成/clips', f'V{n}_C*.json'))):
+        mp4 = js[:-5] + '.mp4'
+        if n == 1 and os.path.basename(js) in ('V1_C01.json', 'V1_C02.json', 'V1_C03.json'): continue
+        if not os.path.exists(mp4): continue
+        if json.load(open(js)).get('status') != 'accepted': continue
+        out.append((mp4, round(dur(mp4) - 0.15, 3)))
+    return out
 CREW = ['配色/front_blue.png', '配色/front_orange.png', '配色/side_blue.png', '配色/side_orange.png']
 
 
@@ -237,28 +247,24 @@ def main(n, outp):
     labels.append('[bed]')
     if n == 1:
         fc.append(f'[0:a]atrim=0:{mg_from},aresample=48000,volume=-1.5dB[pre]'); labels.append('[pre]')
-    if n == 1:
-        nb = len(inputs) // 2 + 2
-        for ci, cf in enumerate(EXTRA3D):
-            o = int((mg_from + 29.875 * ci) * 1000)
-            fc.append(f'[{nb+ci}:a]atrim=0:29.875,aresample=48000,aformat=channel_layouts=stereo,volume=-14dB,afade=t=out:st=29.3:d=0.5,adelay={o}|{o}[xa{ci}]'); labels.append(f'[xa{ci}]')
+    X3 = extra3d(n)
+    nb = len(inputs) // 2 + 2; o3 = mg_from
+    for ci, (cf, cd) in enumerate(X3):
+        o = int(o3 * 1000); o3 += cd
+        fc.append(f'[{nb+ci}:a]atrim=0:{cd},aresample=48000,aformat=channel_layouts=stereo,volume=-14dB,afade=t=out:st={cd-0.5}:d=0.5,adelay={o}|{o}[xa{ci}]'); labels.append(f'[xa{ci}]')
     fc.append(f"{''.join(labels)}amix=inputs={len(labels)}:normalize=0:duration=longest,apad=pad_dur=8,loudnorm=I=-16:TP=-2.2:LRA=11,aresample=48000,atrim=0:{total:.3f}[aout]")
     # video graph
     vin = ['-i', mgv, '-i', J('剪辑/片尾/endcard_5s.mp4')]
-    if n == 1:
-        for cf in EXTRA3D: vin += ['-i', cf]
+    for cf, cd in X3: vin += ['-i', cf]
     base = len(inputs) // 2
     vparts = []
     if n == 1:
         fc.append(f'[0:v]trim=0:{mg_from},setpts=PTS-STARTPTS,scale={W}:{H},fps={FPS},format=yuv420p,setsar=1[v0]'); vparts.append('[v0]')
-        # 3D clips that exist after the prefix (C04 = shots 1.11-1.13)
-        k3 = 0.0
-        for ci, cf in enumerate(EXTRA3D):
-            fc.append(f'[{base+2+ci}:v]trim=0:29.875,setpts=PTS-STARTPTS,scale={W}:{H},fps={FPS},format=yuv420p,setsar=1[x{ci}]'); vparts.append(f'[x{ci}]')
-            k3 += 29.875
-        fc.append(f'[{base}:v]trim={k3}:,setpts=PTS-STARTPTS,scale={W}:{H},fps={FPS},format=yuv420p,setsar=1[v1]'); vparts.append('[v1]')
-    else:
-        fc.append(f'[{base}:v]scale={W}:{H},fps={FPS},format=yuv420p,setsar=1[v1]'); vparts.append('[v1]')
+    k3 = 0.0
+    for ci, (cf, cd) in enumerate(X3):
+        fc.append(f'[{base+2+ci}:v]trim=0:{cd},setpts=PTS-STARTPTS,scale={W}:{H},fps={FPS},format=yuv420p,setsar=1[x{ci}]'); vparts.append(f'[x{ci}]')
+        k3 += cd
+    fc.append(f'[{base}:v]trim={k3}:,setpts=PTS-STARTPTS,scale={W}:{H},fps={FPS},format=yuv420p,setsar=1[v1]'); vparts.append('[v1]')
     fc.append(f'[{base+1}:v]trim=0:5,setpts=PTS-STARTPTS,scale={W}:{H},fps={FPS},format=yuv420p,setsar=1[v2]'); vparts.append('[v2]')
     fc.append(f"{''.join(vparts)}concat=n={len(vparts)}:v=1:a=0,subtitles='{ass}'[vout]")
     cmd = ['ffmpeg', '-y', '-v', 'error'] + inputs + vin + ['-filter_complex', ';'.join(fc), '-map', '[vout]', '-map', '[aout]',
