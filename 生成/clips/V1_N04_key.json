@@ -1,7 +1,19 @@
 {
-  "job_id": "649b420a-d917-48c8-bd1e-ed3fe3cbdaee",
-  "what": "keyframe v4, SUNNY DAY (user 2026-12-10 'make it normal sunny day'): frozen New Employee under a real silver car; start frame for V1_N04 and location ref for N02-N05",
-  "refs": ["725cb5a5", "343023e6", "a03738d8", "509bca16"],
-  "submitted": "2026-12-10T08:38Z",
-  "history": "v1 e6318503 and v2 96f1d216 dropped by server (lookup_failed 08:31Z); v3 70d1fe42 is sunrise, superseded - ignore"
+ "status": "to_submit_when_image_slot_frees",
+ "why": "user 2026-12-10 11:05: NO STRIPE IN ANY HELMET. 649b420a (sunny, striped) and 70d1fe42 (sunrise, striped) hold both image slots; neither is usable.",
+ "model": "nano_banana_pro",
+ "aspect_ratio": "16:9",
+ "medias": [
+  "8450162f-7cfd-446b-acc3-209f8d03ae95",
+  "668e2362-5c41-485f-ad44-c2ebbaac90f6",
+  "a03738d8-b670-4b4a-a0b1-a81e37115af9",
+  "509bca16-c2c3-4753-8bf7-bd980c25f1b2"
+ ],
+ "prompt": "Cinematic film still, low angle wide shot at a Qatar gas-to-liquids refinery on a normal bright sunny day: clear blue sky with a few thin clouds, high midday sun, crisp natural daylight, sharp shadows. A galvanised tube-and-fitting access scaffold four lifts high with timber boards, pipe racks and distillation columns behind. Time is frozen. On the ground under the scaffold stands the New Employee, the stylised 3D mascot worker exactly as @image1 and @image2: round navy head with a large blue glass visor and no face, a completely plain glossy white hard hat with only the red ALTRAD badge on the front (no stripes, no bands, no lines), white ear defenders, yellow coverall with silver reflective bands, black gloves, holding a permit, frozen mid-step. Directly above his head, with clear empty air between them, hanging nose-down in mid-air, frozen: a real, photorealistic modern compact silver hatchback car, about 4 metres long, real metallic paint reflecting the blue sky and the sun, real glass, black tyres, alloy wheels, chrome details, blank number plate, real-world size far bigger than the worker; its large hard-edged shadow falls straight down over him. Beside him stands the Supervisor, the same mascot design as @image3 in a red coverall with the same completely plain white hard hat (only the red ALTRAD badge as @image4, no stripes), both hands spread toward the car. Dust specks frozen in the sunlight. High-end 3D feature film render, anamorphic lens look, natural daylight colours. No text, no watermark.",
+ "superseded": [
+  "e6318503",
+  "96f1d216",
+  "70d1fe42",
+  "649b420a"
+ ]
 }
