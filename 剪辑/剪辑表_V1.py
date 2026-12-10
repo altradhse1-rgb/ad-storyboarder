@@ -47,4 +47,6 @@ vo(3, s17, 3.6)
 s18 = v(C2, 19.958, 30.0, a=CLIP_A, clarity=False, freeze=10.0, id="1.8")
 vo(4, s18, 0.3)
 # end card
-v("剪辑/片尾/endcard_5s.mp4", 0.0, 5.0, a=0, fi=0.5, id="endcard")
+s_end = v("剪辑/片尾/endcard_5s.mp4", 0.0, 5.0, a=0, fi=0.5, id="endcard")
+# instrumental sting (seed_audio, checked: swell, hit at ~2 s, held chord; no speech)
+a("剪辑/音效/endcard_sting.wav", ("V", s_end, 0.0), dur=5.0, kind="sfx", norm=-22, gain=4.0, fo=1.2)

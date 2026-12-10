@@ -1,0 +1,30 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap,DejaVu Sans,54,&H00FFFFFF,&H00FFFFFF,&H00101010,&H80000000,1,0,0,0,100,100,0.5,0,1,3.2,1.5,2,160,160,70,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:05.59,0:00:06.46,Cap,,0,0,0,,{\fad(120,120)}Two seconds.
+Dialogue: 0,0:00:06.46,0:00:09.42,Cap,,0,0,0,,{\fad(120,120)}That's how long this coupler takes to hit
+Dialogue: 0,0:00:09.42,0:00:11.59,Cap,,0,0,0,,{\fad(120,120)}the ground from twenty metres.
+Dialogue: 0,0:00:12.22,0:00:15.24,Cap,,0,0,0,,{\fad(120,120)}Two seconds is not enough time to shout.
+Dialogue: 0,0:00:15.24,0:00:17.27,Cap,,0,0,0,,{\fad(120,120)}Not enough time to look up.
+Dialogue: 0,0:00:17.27,0:00:19.08,Cap,,0,0,0,,{\fad(120,120)}Not enough time to move.
+Dialogue: 0,0:00:29.24,0:00:33.55,Cap,,0,0,0,,{\fad(120,120)}Every dropped object starts with a gap, a
+Dialogue: 0,0:00:33.55,0:00:37.86,Cap,,0,0,0,,{\fad(120,120)}missing control, or something left loose.
+Dialogue: 0,0:00:37.86,0:00:41.64,Cap,,0,0,0,,{\fad(120,120)}Let's find them before gravity does.
+Dialogue: 0,0:00:42.25,0:00:44.32,Cap,,0,0,0,,{\fad(120,120)}Open gaps in the platform.
+Dialogue: 0,0:00:44.32,0:00:47.42,Cap,,0,0,0,,{\fad(120,120)}A tube left loose on the boards doesn't
+Dialogue: 0,0:00:47.42,0:00:48.37,Cap,,0,0,0,,{\fad(120,120)}need a push.
+Dialogue: 0,0:00:48.37,0:00:51.95,Cap,,0,0,0,,{\fad(120,120)}It can roll straight into the gap on its own.
+Dialogue: 0,0:00:52.91,0:00:57.18,Cap,,0,0,0,,{\fad(120,120)}Things don't have to roll to fall.
+Dialogue: 0,0:00:57.18,0:01:01.71,Cap,,0,0,0,,{\fad(120,120)}A boot, a knee or an elbow touches a
+Dialogue: 0,0:01:01.71,0:01:06.49,Cap,,0,0,0,,{\fad(120,120)}coupler sitting near the gap, and that
+Dialogue: 0,0:01:06.49,0:01:09.00,Cap,,0,0,0,,{\fad(120,120)}tiny push is enough.
+Dialogue: 0,0:01:09.00,0:01:11.89,Cap,,0,0,0,,{\fad(120,120)}You won't even feel it.
