@@ -22,6 +22,13 @@ def a(src, at, **kw):
     A.append(dict(src=src, at=at, **kw))
 
 
+def push(live_s, hold_s, zoom=0.12):
+    """Slow push-in over a held last frame so nothing sits still on screen (R-00: fully animated)."""
+    n = int(round(live_s * 24)); r = zoom / max(hold_s * 24, 1)
+    return (f"zoompan=z='if(lt(on,{n}),1,1+{r:.6f}*(on-{n}))':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)'"
+            f":d=1:s=1920x1080:fps=24")
+
+
 def vo(n, shot, off):
     a(VO % n, ("V", shot, off), kind="voice", norm=-18, clarity=False, raw=True)
 
@@ -41,10 +48,10 @@ s15 = v(C1, 25.042, 30.0, a=CLIP_A, clarity=False, id="1.5")
 s16 = v(C2, 0.0, 9.708, a=CLIP_A, clarity=False, id="1.6")
 vo(2, s16, 0.3)
 # 1.7 tube rolls into the gap -> L03 "Open gaps in the platform..." (10.1 s); hold the empty boards 4.2 s
-s17 = v(C2, 9.958, 19.708, a=CLIP_A, clarity=False, freeze=4.2, id="1.7")
+s17 = v(C2, 9.958, 19.708, a=CLIP_A, clarity=False, freeze=4.2, fx=push(19.708 - 9.958, 4.2), id="1.7")
 vo(3, s17, 3.6)
 # 1.8 knee brushes the coupler -> L04 "Things don't have to roll to fall..." (19.4 s)
-s18 = v(C2, 19.958, 30.0, a=CLIP_A, clarity=False, freeze=10.0, id="1.8")
+s18 = v(C2, 19.958, 30.0, a=CLIP_A, clarity=False, freeze=10.0, fx=push(30.0 - 19.958, 10.0), id="1.8")
 vo(4, s18, 0.3)
 # end card
 s_end = v("剪辑/片尾/endcard_5s.mp4", 0.0, 5.0, a=0, fi=0.5, id="endcard")
