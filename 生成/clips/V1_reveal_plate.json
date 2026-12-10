@@ -1,0 +1,8 @@
+{
+ "status": "submitted",
+ "job_id": "d9dec7e2-0736-41c1-8000-c8d9feaa62bc",
+ "model": "nano_banana_pro",
+ "resolution": "2k (4k not covered by the free trial)",
+ "why": "user 2026-12-10: after the wipe 'it is a close frame and the frame widens and see the whole car still hanging'. Frozen world -> a still plate + camera pull-back (剪辑/n01_reveal.py). No Supervisor in the plate (his hand wipes the lens).",
+ "out": "素材库/场景/V1_reveal_plate.png"
+}
