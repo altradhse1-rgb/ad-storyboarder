@@ -1,1 +1,6 @@
-{"job_id":"96f1d216-7a45-40bf-bd83-d9a8c908e261","what":"keyframe v2 (correct New Employee refs): frozen New Employee under a real silver car; start frame for V1_N04","submitted":"06:43Z","replaces":"e6318503 (old stripe-less refs; ignore unless v2 fails)"}
+{
+  "job_id": "70d1fe42-1031-4f61-9ca1-ff455539cef6",
+  "what": "keyframe v3 (resubmit of v2, same prompt and refs 725cb5a5, 343023e6, a03738d8, 509bca16): frozen New Employee under a real silver car; start frame for V1_N04",
+  "submitted": "2026-12-10T08:33Z",
+  "history": "v1 e6318503 and v2 96f1d216 sat in 'waiting' ~2h, then lookup_failed (dropped by the server, no output) at 08:31Z"
+}
