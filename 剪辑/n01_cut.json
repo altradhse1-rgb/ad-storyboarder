@@ -24,10 +24,11 @@
  },
  "n05": {
   "src": "生成/clips/V1_N05.mp4",
-  "shot2": 5.0,
-  "shot3": 9.0,
+  "shot2": 6.0,
+  "shot3": 8.958,
   "out": 15.0,
   "l03_at": 2.5,
-  "l02_off": 0.3
+  "l02_off": 0.3,
+  "_note": "N05 real: reveal 0-6 continuous pull-back, fold+fly 6-8.958, tool box 8.958-12.083, toe board 12.083-15"
  }
 }

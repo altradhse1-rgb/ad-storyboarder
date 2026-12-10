@@ -105,9 +105,9 @@
  ],
  "16": [
   [
-   "V1_C01n",
-   0.0,
-   5.042
+   "V1_N05",
+   8.958,
+   15.0
   ]
  ],
  "17": [
@@ -149,5 +149,6 @@
    11.4
   ]
  ],
- "_note2": "2026-12-10: V1_C01 (U-bolt) -> V1_C01n (built from V1_N02, the user's real double coupler, same layout). Line 16 -> V1_N05 tool box + toe board once N05 passes."
+ "_note2": "2026-12-10: V1_C01 (U-bolt) -> V1_C01n (built from V1_N02, the user's real double coupler, same layout). Line 16 -> V1_N05 tool box + toe board once N05 passes.",
+ "_note3": "2026-12-10 23:10 UTC: line 16 now shows the new N05 tool box + toe board (8.958-15.0)"
 }
