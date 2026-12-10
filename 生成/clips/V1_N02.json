@@ -1,6 +1,8 @@
 {
- "status": "submitted",
+ "status": "passed",
  "job_id": "325d0fd1-7914-41ce-bab2-1c9fd3fcb3be",
  "submitted": "2026-12-10T12:59:16.349253Z",
- "note": "resubmitted 2026-12-10 ~13:10 with the user's coupler photos (@image11/@image12); old job ab2bd0ef and keyframe 342ea98c are gone (lookup_failed; user cleared the queue: 'there is no work now')"
+ "note": "resubmitted 2026-12-10 ~13:10 with the user's coupler photos (@image11/@image12); old job ab2bd0ef and keyframe 342ea98c are gone (lookup_failed; user cleared the queue: 'there is no work now')",
+ "file": "\u751f\u6210/clips/V1_N02.mp4",
+ "checked": "2026-12-10 16:15Z: double coupler matches photos; plain white helmet + red badge; sunny; coupler stops above helmet with air gap; 5 shots at 0/3.708/6.625/10.042/12.833"
 }

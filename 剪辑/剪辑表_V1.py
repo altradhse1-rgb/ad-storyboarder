@@ -9,7 +9,7 @@ V, A, SUBS, DUCK_EXTRA = [], [], [], []
 DUCK_DB = -8.0
 TARGET_I = -16.0          # training video, spoken word: -16 LUFS integrated
 SIZE, FRAME = "1920x1080", "none"
-C1, C2, C3 = "生成/clips/V1_C01.mp4", "生成/clips/V1_C02.mp4", "生成/clips/V1_C03.mp4"
+C1, C2, C3 = "生成/clips/V1_C01n.mp4", "生成/clips/V1_C02.mp4", "生成/clips/V1_C03.mp4"
 VO = "剪辑/vo_v1_L%02d.wav"
 CLIP_A = 0.55             # clip SFX sit under narration
 
