@@ -19,7 +19,7 @@ import numpy as np
 from scipy import ndimage as ndi
 from PIL import Image, ImageFilter
 
-W, H, FPS = 1920, 1080, 25
+W, H, FPS = 1920, 1080, 24
 h, w = H // 2, W // 2                                   # the liquid field is built at half resolution
 rng = np.random.default_rng(7)
 yy, xx = np.mgrid[0:h, 0:w].astype(np.float32)
