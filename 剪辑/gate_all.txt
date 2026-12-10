@@ -1,0 +1,61 @@
+== final/ALTRAD_Safety_V1_Dropped_Objects_1080p.mp4
+✓ 有音轨
+✓ 画面 243.333s 与声音 243.285s 长度一致
+⚠ sync_ALTRAD_Safety_V1_Dropped_Objects_1080p.json 记的是 V1_draft.mp4，不是这个成片：同步和切点结论可能对不上，用 --sync 指定
+✓ 无声洞（连续 2 秒 < -45 dBFS）：无
+✓ 爆音（单秒 > -6 dBFS）：无
+✓ 整合响度 -16.3 LUFS（目标 -16.0±1）
+✓ 真峰值 -2.2 dBFS（≤ -1.5）
+· 2～8kHz 占比 -14.2 dB（越低越柔；没有上一版可比）
+✓ final/ 顶层成片 5 个（应为 5 个，一个交付规格一个）：['ALTRAD_Safety_V1_Dropped_Objects_1080p.mp4', 'ALTRAD_Safety_V2_The_Human_Chain_1080p.mp4', 'ALTRAD_Safety_V3_Thirty_Steps_1080p.mp4', 'ALTRAD_Safety_V4_The_Way_Out_1080p.mp4', 'ALTRAD_Safety_V5_Ready_Check_1080p.mp4']
+✓ final/ 里没有 .env
+✓ final/ 文件名里没有密钥样的字符串
+门禁通过
+== final/ALTRAD_Safety_V2_The_Human_Chain_1080p.mp4
+✓ 有音轨
+✓ 画面 195.667s 与声音 195.669s 长度一致
+✓ 无声洞（连续 2 秒 < -45 dBFS）：无
+✓ 爆音（单秒 > -6 dBFS）：无
+✓ 整合响度 -16.0 LUFS（目标 -16.0±1）
+✓ 真峰值 -1.8 dBFS（≤ -1.5）
+· 2～8kHz 占比 -13.4 dB（越低越柔；没有上一版可比）
+✓ final/ 顶层成片 5 个（应为 5 个，一个交付规格一个）：['ALTRAD_Safety_V1_Dropped_Objects_1080p.mp4', 'ALTRAD_Safety_V2_The_Human_Chain_1080p.mp4', 'ALTRAD_Safety_V3_Thirty_Steps_1080p.mp4', 'ALTRAD_Safety_V4_The_Way_Out_1080p.mp4', 'ALTRAD_Safety_V5_Ready_Check_1080p.mp4']
+✓ final/ 里没有 .env
+✓ final/ 文件名里没有密钥样的字符串
+门禁通过
+== final/ALTRAD_Safety_V3_Thirty_Steps_1080p.mp4
+✓ 有音轨
+✓ 画面 182.542s 与声音 182.549s 长度一致
+✓ 无声洞（连续 2 秒 < -45 dBFS）：无
+✓ 爆音（单秒 > -6 dBFS）：无
+✓ 整合响度 -16.1 LUFS（目标 -16.0±1）
+✓ 真峰值 -2.1 dBFS（≤ -1.5）
+· 2～8kHz 占比 -12.4 dB（越低越柔；没有上一版可比）
+✓ final/ 顶层成片 5 个（应为 5 个，一个交付规格一个）：['ALTRAD_Safety_V1_Dropped_Objects_1080p.mp4', 'ALTRAD_Safety_V2_The_Human_Chain_1080p.mp4', 'ALTRAD_Safety_V3_Thirty_Steps_1080p.mp4', 'ALTRAD_Safety_V4_The_Way_Out_1080p.mp4', 'ALTRAD_Safety_V5_Ready_Check_1080p.mp4']
+✓ final/ 里没有 .env
+✓ final/ 文件名里没有密钥样的字符串
+门禁通过
+== final/ALTRAD_Safety_V4_The_Way_Out_1080p.mp4
+✓ 有音轨
+✓ 画面 112.583s 与声音 112.597s 长度一致
+✓ 无声洞（连续 2 秒 < -45 dBFS）：无
+✓ 爆音（单秒 > -6 dBFS）：无
+✓ 整合响度 -16.1 LUFS（目标 -16.0±1）
+✓ 真峰值 -2.1 dBFS（≤ -1.5）
+· 2～8kHz 占比 -13.4 dB（越低越柔；没有上一版可比）
+✓ final/ 顶层成片 5 个（应为 5 个，一个交付规格一个）：['ALTRAD_Safety_V1_Dropped_Objects_1080p.mp4', 'ALTRAD_Safety_V2_The_Human_Chain_1080p.mp4', 'ALTRAD_Safety_V3_Thirty_Steps_1080p.mp4', 'ALTRAD_Safety_V4_The_Way_Out_1080p.mp4', 'ALTRAD_Safety_V5_Ready_Check_1080p.mp4']
+✓ final/ 里没有 .env
+✓ final/ 文件名里没有密钥样的字符串
+门禁通过
+== final/ALTRAD_Safety_V5_Ready_Check_1080p.mp4
+✓ 有音轨
+✓ 画面 227.125s 与声音 227.072s 长度一致
+✓ 无声洞（连续 2 秒 < -45 dBFS）：无
+✓ 爆音（单秒 > -6 dBFS）：无
+✓ 整合响度 -16.0 LUFS（目标 -16.0±1）
+✓ 真峰值 -2.0 dBFS（≤ -1.5）
+· 2～8kHz 占比 -13.9 dB（越低越柔；没有上一版可比）
+✓ final/ 顶层成片 5 个（应为 5 个，一个交付规格一个）：['ALTRAD_Safety_V1_Dropped_Objects_1080p.mp4', 'ALTRAD_Safety_V2_The_Human_Chain_1080p.mp4', 'ALTRAD_Safety_V3_Thirty_Steps_1080p.mp4', 'ALTRAD_Safety_V4_The_Way_Out_1080p.mp4', 'ALTRAD_Safety_V5_Ready_Check_1080p.mp4']
+✓ final/ 里没有 .env
+✓ final/ 文件名里没有密钥样的字符串
+门禁通过
