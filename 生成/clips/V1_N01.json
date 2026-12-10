@@ -1,1 +1,7 @@
-{"job_id":"b965f3c8-7279-4732-86b9-cf8e59b7bb1b","what":"V1_N01 30s cinematic opening","submitted":"2026-12-10T06:25Z"}
+{
+ "job_id": "b965f3c8-7279-4732-86b9-cf8e59b7bb1b",
+ "what": "V1_N01 30s cinematic opening",
+ "submitted": "2026-12-10T06:25Z",
+ "status": "completed_not_used",
+ "note": "downloaded 09:41Z; old stripe-less refs and sunrise light, so not used (user: sunny day, exact helmets)"
+}
