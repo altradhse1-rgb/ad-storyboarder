@@ -1,6 +1,7 @@
 {
-  "job_id": "70d1fe42-1031-4f61-9ca1-ff455539cef6",
-  "what": "keyframe v3 (resubmit of v2, same prompt and refs 725cb5a5, 343023e6, a03738d8, 509bca16): frozen New Employee under a real silver car; start frame for V1_N04",
-  "submitted": "2026-12-10T08:33Z",
-  "history": "v1 e6318503 and v2 96f1d216 sat in 'waiting' ~2h, then lookup_failed (dropped by the server, no output) at 08:31Z"
+  "job_id": "649b420a-d917-48c8-bd1e-ed3fe3cbdaee",
+  "what": "keyframe v4, SUNNY DAY (user 2026-12-10 'make it normal sunny day'): frozen New Employee under a real silver car; start frame for V1_N04 and location ref for N02-N05",
+  "refs": ["725cb5a5", "343023e6", "a03738d8", "509bca16"],
+  "submitted": "2026-12-10T08:38Z",
+  "history": "v1 e6318503 and v2 96f1d216 dropped by server (lookup_failed 08:31Z); v3 70d1fe42 is sunrise, superseded - ignore"
 }
