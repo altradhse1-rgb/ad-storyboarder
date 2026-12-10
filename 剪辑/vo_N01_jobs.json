@@ -7,11 +7,12 @@
  "ref": "7a556dbf-84b6-4203-9e6c-bb4b7530e5b5",
  "done": {
   "1": "剪辑/vo_N01_L01.wav (7.8 s; heard: 'from twenty metres it hits like a car it would kill him instantly')",
-  "2": "剪辑/vo_N01_L02.wav (5.3 s; heard: 'secure it and it never falls')"
+  "2": "剪辑/vo_N01_L02.wav (5.3 s; heard: 'secure it and it never falls')",
+  "0": "剪辑/vo_N01_L00.wav (6.7 s; heard: 'see this a few seconds ago it was a halt q popular' = half-kilo coupler, rough ASR)"
  },
  "sfx": {
-  "timestop": "b41be9ce-40d2-44b2-b870-bef5c5c765ca",
-  "transform_groan": null
+  "timestop": "剪辑/音效/timestop.wav (4.0 s, job b41be9ce)",
+  "transform_groan": "92a6848d-c644-4cc6-94be-da30121af44e"
  },
  "lines": {
   "0": "See this? A few seconds ago... it was a half-kilo coupler.",
