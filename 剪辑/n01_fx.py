@@ -83,7 +83,7 @@ def weight_roll(t, dur, x=960, y=300, roll=1.8):
         d.text((x - bw / 2, y - 95 * s), big, font=f2, fill=WHITE + (a,))
         if tt > 0.4:
             kk = min(ease((tt - 0.4) / 0.4), k)
-            spaced(d, (x, y + 120), 'THE WEIGHT OF A CAR', F('Inter-Bold.otf', 34), AMBER + (int(255 * kk),), 10)
+            spaced(d, (x, y + 120), 'OF IMPACT FORCE', F('Inter-Bold.otf', 34), AMBER + (int(255 * kk),), 10)
     return im
 
 
