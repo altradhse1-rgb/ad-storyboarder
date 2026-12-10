@@ -91,7 +91,19 @@ def _cloth():
     arm_r, arm_g, arm_b = 0.52 * (1 - band) + 0.78 * band, 0.05 * (1 - band) + 0.80 * band, 0.05 * (1 - band) + 0.82 * band
     m = arm * (1 - rag)
     r = r * (1 - m) + arm_r * m; g = g * (1 - m) + arm_g * m; b = b * (1 - m) + arm_b * m
-    a = np.maximum(rag, arm)
+    # black work glove gripping the bunched rag: palm on the trailing side, four fingers curled over the rag's face
+    def capsule(x0, y0, x1, y1, rr):
+        vx, vy = x1 - x0, y1 - y0; L2 = vx * vx + vy * vy
+        u = np.clip(((cx - x0) * vx + (cy - y0) * vy) / L2, 0, 1)
+        return smooth(rr, rr * 0.8, np.hypot(cx - (x0 + u * vx), cy - (y0 + u * vy)))
+    glove = smooth(1.0, 0.85, np.hypot((cx - CW * .20) / 250, (cy - CH * .60) / 330))
+    for i in range(4):
+        y = CH * (0.43 + 0.075 * i)
+        glove = np.maximum(glove, capsule(CW * .22, y, CW * (.47 - .02 * abs(i - 1.5)), y + 40, 62 - 4 * i))
+    knuckle = np.clip(np.sin(cy * 0.04) * .5 + .5, 0, 1) * glove * 0.05
+    gm = glove
+    r = r * (1 - gm) + (0.07 + knuckle) * gm; g = g * (1 - gm) + (0.07 + knuckle) * gm; b = b * (1 - gm) + (0.08 + knuckle) * gm
+    a = np.maximum(np.maximum(rag, arm), glove)
     im = Image.fromarray(np.dstack([np.stack([r, g, b], -1) * 255, a[..., None] * 255]).astype(np.uint8), 'RGBA')
     im = im.filter(ImageFilter.GaussianBlur(26))               # defocus: it is touching the lens
     arr = np.asarray(im, np.float32)
