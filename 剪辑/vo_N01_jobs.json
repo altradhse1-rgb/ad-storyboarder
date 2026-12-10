@@ -15,8 +15,13 @@
   "transform_groan": "92a6848d-c644-4cc6-94be-da30121af44e"
  },
  "lines": {
-  "0": "See this? A few seconds ago... it was a half-kilo coupler.",
-  "1": "From twenty metres, it hits like a car. It would kill him instantly.",
+  "0": "See this? A few seconds ago... it was just a half-kilo coupler.",
+  "1": "Now... from twenty metres... it hits like a car. It would kill him instantly.",
   "2": "Secure it... and it never falls."
+ },
+ "v2": {
+  "0": "0cec4e76-1e10-4bdd-8a94-c4d5c1b0ccfe",
+  "1": "112bcc7b-abd2-4048-aab0-194ca2237994",
+  "note": "polished lines, user 2026-12-10; when done download over 剪辑/vo_N01_L00.wav and L01.wav, check with whisper. L02 unchanged."
  }
 }
