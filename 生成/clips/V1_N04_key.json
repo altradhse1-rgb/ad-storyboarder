@@ -1,5 +1,5 @@
 {
- "status": "to_submit_when_image_slot_frees",
+ "status": "submitted",
  "why": "user 2026-12-10 11:05: NO STRIPE IN ANY HELMET. 649b420a (sunny, striped) and 70d1fe42 (sunrise, striped) hold both image slots; neither is usable.",
  "model": "nano_banana_pro",
  "aspect_ratio": "16:9",
@@ -15,5 +15,6 @@
   "96f1d216",
   "70d1fe42",
   "649b420a"
- ]
+ ],
+ "job_id": "342ea98c-4f63-43cd-b71b-a82d1b9b03cd"
 }

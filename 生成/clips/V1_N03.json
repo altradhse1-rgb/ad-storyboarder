@@ -1,1 +1,7 @@
-{"job_id":"824aad79-494e-46c8-a5d8-e49a0b079640","what":"V1_N03 freeze + Supervisor walks in, SUNNY, 11 refs","submitted":"2026-12-10T09:42Z"}
+{
+ "job_id": "824aad79-494e-46c8-a5d8-e49a0b079640",
+ "what": "V1_N03 freeze + Supervisor walks in, SUNNY, 11 refs",
+ "submitted": "2026-12-10T09:42Z",
+ "status": "cancelled_by_user",
+ "note": "striped helmets; user cancelled all Higgsfield jobs ~11:15Z; must be resubmitted from plan.json"
+}
