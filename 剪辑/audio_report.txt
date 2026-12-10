@@ -3,6 +3,6 @@
   29.09s voice vo_v1_L02.wav                gain  +0.3 dB dur 12.8  
   42.10s voice vo_v1_L03.wav                gain  +0.4 dB dur 10.1  
   52.76s voice vo_v1_L04.wav                gain  +0.6 dB dur 19.38  
-  72.40s voice vo_v1_L05.wav                gain  +0.4 dB dur 24.39  
-  97.65s voice vo_v1_L06.wav                gain  +1.2 dB dur 22.78  
- 120.96s sfx   endcard_sting.wav            gain  -4.1 dB dur 5.0  
+  72.41s voice vo_v1_L05.wav                gain  +0.4 dB dur 24.39  
+  97.48s voice vo_v1_L06.wav                gain  +1.2 dB dur 22.78  
+ 120.79s sfx   endcard_sting.wav            gain  -4.1 dB dur 5.0  

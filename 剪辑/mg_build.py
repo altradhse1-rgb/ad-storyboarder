@@ -17,6 +17,14 @@ RED = (226, 0, 26); INK = (28, 28, 32)
 ROLE = {'SUPERVISOR': ('main_front.png', 'main_side.png', RED, 'SUPERVISOR'),
         'NEW EMPLOYEE': ('配色/front_yellow.png', '配色/side_yellow.png', (245, 190, 0), 'NEW EMPLOYEE'),
         'PA': (None, None, (40, 120, 220), 'SITE PA')}
+def _pre1():
+    for l in open(J('剪辑/audio_report.txt')):
+        if 'endcard_sting' in l: return float(l.split()[0].rstrip('s'))
+
+
+PRE1 = _pre1()
+
+
 def extra3d(n):
     # accepted 3D clips for video n, in order; V1 C01-C03 already live in the V1 prefix edit
     import glob
@@ -26,7 +34,8 @@ def extra3d(n):
         if n == 1 and os.path.basename(js) in ('V1_C01.json', 'V1_C02.json', 'V1_C03.json'): continue
         if not os.path.exists(mp4): continue
         if json.load(open(js)).get('status') != 'accepted': continue
-        out.append((mp4, round(dur(mp4) - 0.15, 3)))
+        ci_ = float(json.load(open(js)).get('in', 0.0))
+        out.append((mp4, ci_, round(dur(mp4) - 0.15 - ci_, 3)))
     return out
 CREW = ['配色/front_blue.png', '配色/front_orange.png', '配色/side_blue.png', '配色/side_orange.png']
 
@@ -145,7 +154,7 @@ def render_seg(still, seconds, k, out):
     zin = k % 3 != 2
     z = f"1+0.07*on/{nfr}" if zin else f"1.07-0.07*on/{nfr}"
     vf = (f"zoompan=z='{z}':x='(iw-iw/zoom)*{px}':y='(ih-ih/zoom)*{py}':d={nfr}:s={W}x{H}:fps={FPS},"
-          f"fade=t=in:st=0:d=0.25,format=yuv420p")
+          f"format=yuv420p")
     subprocess.run(['ffmpeg', '-y', '-v', 'error', '-i', still, '-vf', vf, '-frames:v', str(nfr),
                     '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '19', '-r', str(FPS), out], check=True)
 
@@ -175,7 +184,7 @@ def main(n, outp):
     t = 0.0; segs = []; voice = []  # (abs_start, wav, text)
     first = 0
     if n == 1:
-        pre = 120.96
+        pre = PRE1
         rep = [l.split() for l in open(J('剪辑/audio_report.txt')) if ' voice ' in l]
         for i, r in enumerate(rep):
             voice.append((float(r[0].rstrip('s')), None, L[i]['text']))
@@ -242,27 +251,27 @@ def main(n, outp):
     inputs += ['-i', J('剪辑/音效/endcard_sting.wav')]; si = len(inputs) // 2 - 1
     fc.append(f'[{si}:a]aresample=48000,aformat=channel_layouts=stereo,atrim=0:5,afade=t=out:st=3.8:d=1.2,volume=-2dB,adelay={int(end_at*1000)}|{int(end_at*1000)}[st]')
     labels.append('[st]')
-    mg_from = 120.96 if n == 1 else 0
+    mg_from = PRE1 if n == 1 else 0
     fc.append(f'anoisesrc=color=brown:amplitude=0.15:sample_rate=48000:d={total-mg_from:.3f},lowpass=f=700,highpass=f=40,aformat=channel_layouts=stereo,volume=-9dB,afade=t=in:d=1,adelay={int(mg_from*1000)}|{int(mg_from*1000)}[bed]')
     labels.append('[bed]')
     if n == 1:
         fc.append(f'[0:a]atrim=0:{mg_from},aresample=48000,volume=-1.5dB[pre]'); labels.append('[pre]')
     X3 = extra3d(n)
     nb = len(inputs) // 2 + 2; o3 = mg_from
-    for ci, (cf, cd) in enumerate(X3):
+    for ci, (cf, cin, cd) in enumerate(X3):
         o = int(o3 * 1000); o3 += cd
-        fc.append(f'[{nb+ci}:a]atrim=0:{cd},aresample=48000,aformat=channel_layouts=stereo,volume=-14dB,afade=t=out:st={cd-0.5}:d=0.5,adelay={o}|{o}[xa{ci}]'); labels.append(f'[xa{ci}]')
+        fc.append(f'[{nb+ci}:a]atrim={cin}:{cin+cd},asetpts=PTS-STARTPTS,aresample=48000,aformat=channel_layouts=stereo,volume=-14dB,afade=t=out:st={cd-0.5}:d=0.5,adelay={o}|{o}[xa{ci}]'); labels.append(f'[xa{ci}]')
     fc.append(f"{''.join(labels)}amix=inputs={len(labels)}:normalize=0:duration=longest,apad=pad_dur=8,loudnorm=I=-16:TP=-2.2:LRA=11,aresample=48000,atrim=0:{total:.3f}[aout]")
     # video graph
     vin = ['-i', mgv, '-i', J('剪辑/片尾/endcard_5s.mp4')]
-    for cf, cd in X3: vin += ['-i', cf]
+    for cf, cin, cd in X3: vin += ['-i', cf]
     base = len(inputs) // 2
     vparts = []
     if n == 1:
         fc.append(f'[0:v]trim=0:{mg_from},setpts=PTS-STARTPTS,scale={W}:{H},fps={FPS},format=yuv420p,setsar=1[v0]'); vparts.append('[v0]')
     k3 = 0.0
-    for ci, (cf, cd) in enumerate(X3):
-        fc.append(f'[{base+2+ci}:v]trim=0:{cd},setpts=PTS-STARTPTS,scale={W}:{H},fps={FPS},format=yuv420p,setsar=1[x{ci}]'); vparts.append(f'[x{ci}]')
+    for ci, (cf, cin, cd) in enumerate(X3):
+        fc.append(f'[{base+2+ci}:v]trim={cin}:{cin+cd},setpts=PTS-STARTPTS,scale={W}:{H},fps={FPS},format=yuv420p,setsar=1[x{ci}]'); vparts.append(f'[x{ci}]')
         k3 += cd
     fc.append(f'[{base}:v]trim={k3}:,setpts=PTS-STARTPTS,scale={W}:{H},fps={FPS},format=yuv420p,setsar=1[v1]'); vparts.append('[v1]')
     fc.append(f'[{base+1}:v]trim=0:5,setpts=PTS-STARTPTS,scale={W}:{H},fps={FPS},format=yuv420p,setsar=1[v2]'); vparts.append('[v2]')

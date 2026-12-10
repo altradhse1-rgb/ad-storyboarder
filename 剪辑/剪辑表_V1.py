@@ -48,18 +48,20 @@ s15 = v(C1, 25.042, 30.0, a=CLIP_A, clarity=False, id="1.5")
 s16 = v(C2, 0.0, 9.708, a=CLIP_A, clarity=False, id="1.6")
 vo(2, s16, 0.3)
 # 1.7 tube rolls into the gap -> L03 "Open gaps in the platform..." (10.1 s); hold the empty boards 4.2 s
-s17 = v(C2, 9.958, 19.708, a=CLIP_A, clarity=False, freeze=4.2, fx=push(19.708 - 9.958, 4.2), id="1.7")
+s17 = v(C2, 9.958, 19.5, a=CLIP_A, clarity=False, freeze=4.408, fx=push(19.5 - 9.958, 4.408), id="1.7")
 vo(3, s17, 3.6)
 # 1.8 knee brushes the coupler -> L04 "Things don't have to roll to fall..." (19.4 s)
 s18 = v(C2, 19.958, 30.0, a=CLIP_A, clarity=False, freeze=6.0, fx=push(30.0 - 19.958, 6.0), id="1.8")
 vo(4, s18, 0.3)   # 19.4 s: runs ~3.7 s on into 1.9a
-# 1.9a tube swing flicks the spanner into the gap -> L05 "And the work itself creates momentum..." (24.4 s, runs to the reprise)
-s19a = v(C3, 0.0, 9.75, a=CLIP_A, clarity=False, id="1.9a")
-vo(5, s19a, 3.9)
-# 1.9b board slides the clip in, bag nudges the pin over
-s19b = v(C3, 10.0, 14.75, a=CLIP_A, clarity=False, freeze=2.0, fx=push(4.75, 2.0), id="1.9b")
+# 1.9a tube swing: only the first 2.2 s (before the spanner floats unnaturally, review 2026-12-10)
+s19a = v(C3, 0.0, 2.2, a=CLIP_A, clarity=False, id="1.9a")
+# 1.9b board slides the clip in, bag nudges the pin over -> L05 "And the work itself creates momentum..." (24.4 s)
+s19b = v(C3, 10.0, 14.75, a=CLIP_A, clarity=False, freeze=3.5, fx=push(4.75, 3.5), id="1.9b")
+vo(5, s19b, 1.7)
+# reprise of 1.2 boot nudging the coupler to the edge under "anything resting near a gap gets pushed"
+s19d = v(C1, 5.292, 9.667, a=CLIP_A * 0.8, clarity=False, id="1.9 reprise of 1.2 (boot nudges coupler)")
 # reprise of 1.7 (tube rolls into the gap) under "If it's near the gap, it's already in the drop zone."
-s19r = v(C2, 9.958, 19.708, a=CLIP_A * 0.8, clarity=False, freeze=2.5, fx=push(19.708 - 9.958, 2.5), id="1.9 reprise of 1.7")
+s19r = v(C2, 9.958, 19.5, a=CLIP_A * 0.8, clarity=False, freeze=4.208, fx=push(19.5 - 9.958, 4.208), id="1.9 reprise of 1.7")
 # 1.10 safe: boards butted tight, hand along the joint -> L06 "Fully board every working platform..."
 s110 = v(C3, 15.0, 25.0, a=CLIP_A, clarity=False, freeze=4.0, fx=push(10.0, 4.0), id="1.10")
 vo(6, s110, 0.4)  # 22.8 s: runs on over the Supervisor reprise
