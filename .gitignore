@@ -13,3 +13,4 @@ __pycache__/
 剪辑/cache/
 剪辑/草稿/*.mp4
 剪辑/草稿/**/*.mp4
+剪辑/panels/
