@@ -134,3 +134,32 @@ def render(path, fn, dur, **kw):
                           '-c:v', 'qtrle', path], stdin=subprocess.PIPE)
     for i in range(int(round(dur * FPS))): p.stdin.write(fn(i / FPS, dur, **kw).tobytes())
     p.stdin.close(); p.wait(); return path
+
+
+def calc_card(t, dur, x=1330, y=230):
+    """'DROP CALCULATOR' card: rows type in one by one, the result lands in red.
+    0.5 kg, 20 m: v = sqrt(2gh) = 19.8 m/s (71 km/h); E = mgh = 98 J (2.5x the 40 J serious-injury guide);
+    stopped in 1 cm by the helmet/head: F = E/d = 9.8 kN = ~1,000 kg-force."""
+    im, d = blank(); k = fade(t, dur, 0.3, 0.4); a = int(235 * k)
+    w, h = 500, 470
+    glass = Image.new('RGBA', (W, H)); gd = ImageDraw.Draw(glass)
+    gd.rounded_rectangle([x, y, x + w, y + h], 18, fill=(8, 14, 24, int(205 * k)), outline=(170, 220, 255, int(90 * k)), width=2)
+    im.alpha_composite(glass); d = ImageDraw.Draw(im)
+    spaced(d, (x + 30, y + 26), 'DROP CALCULATOR', F('Inter-Bold.otf', 24), ICE + (a,), 8, False)
+    rows = [('MASS', '0.5 kg'), ('HEIGHT', '20 m'), ('IMPACT SPEED', '71 km/h'), ('ENERGY', '98 J'), ('STOPPED IN', '1 cm')]
+    fl, fv = F('Inter-SemiBold.otf', 24), F('Inter-Bold.otf', 34)
+    for i, (lab, val) in enumerate(rows):
+        tt = t - 0.35 - 0.32 * i
+        if tt <= 0: break
+        p = ease(tt / 0.25); yy = y + 80 + 56 * i
+        d.text((x + 30, yy + 6), lab, font=fl, fill=(170, 180, 195, int(a * p)))
+        n = max(1, int(len(val) * min(1, tt / 0.25)))
+        vw = d.textlength(val, font=fv); d.text((x + w - 30 - vw, yy), val[:n], font=fv, fill=WHITE + (int(a * p),))
+    tt = t - 0.35 - 0.32 * len(rows)
+    if tt > 0:
+        p = ease(tt / 0.3); yy = y + 80 + 56 * len(rows) + 10
+        d.line([(x + 30, yy), (x + w - 30, yy)], fill=(255, 255, 255, int(120 * p * k)), width=2)
+        d.text((x + 30, yy + 16), 'HITS WITH', font=F('Inter-Bold.otf', 26), fill=RED + (int(a * p),))
+        s = 1 + 0.4 * (1 - ease(tt / 0.2)); f = F('Inter-Black.otf', int(56 * s)); r = '≈ 1,000 kg'
+        rw = d.textlength(r, font=f); d.text((x + w - 30 - rw, yy + 8), r, font=f, fill=RED + (int(255 * p * k),))
+    return im
