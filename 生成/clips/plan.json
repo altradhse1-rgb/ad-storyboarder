@@ -1760,5 +1760,71 @@
     "value": "668e2362-5c41-485f-ad44-c2ebbaac90f6"
    }
   ]
+ },
+ {
+  "clip": "V1_N01",
+  "video": 1,
+  "shots": [
+   "N1",
+   "N2",
+   "N3",
+   "N4",
+   "N5",
+   "N6"
+  ],
+  "at": "0:00",
+  "dur": 30,
+  "cast": [
+   "Scaffolder2",
+   "NewEmployee"
+  ],
+  "prompt": "A 30-second cinematic sequence of 6 shots with hard cuts, from a dramatic safety film.\nShot 1 (4 s): Extreme close-up at board level, 20 metres up a tube scaffold on a refinery: a steel scaffold double coupler lying loose on the very edge of a timber board, orange sunrise behind. Action: the black safety boot of Scaffolder 2 (orange coverall) walks past; the side of the boot catches the coupler by accident and it slides off the edge and drops out of frame. Locked camera.\nShot 2 (4 s): Extreme low angle from the ground looking straight up the scaffold: the coupler falls straight down toward the camera, getting bigger fast, tumbling, motion blur.\nShot 3 (6 s): Medium shot on the ground: the New Employee (yellow coverall, two green stripes on his hard hat) stands under the scaffold looking up. The falling coupler is half a metre above his hard hat. Action: time stops completely — the coupler hangs frozen in mid-air above his head, dust specks frozen in the light; the camera slowly orbits around the frozen moment. The New Employee is frozen too.\nShot 4 (6 s): Same frozen moment, wider. Action: with a smooth metallic transformation the small coupler grows and reshapes into a full-size silver hatchback car hanging upside down in mid-air directly above the New Employee, in the same frozen position, its huge shadow falling over him. The camera slowly pulls back to show the size of the car over the tiny worker. Everything else stays frozen.\nShot 5 (5 s): Same wide framing. Action: the car shrinks and reshapes back into the small steel coupler, then time runs backwards: the coupler flies back up the scaffold, rising past the lifts in reverse, and lands back on the edge of the timber board 20 metres up.\nShot 6 (5 s): Close-up at board level on the platform: Scaffolder 2 (orange coverall) kneels, picks up the coupler with his black gloves, places it into an open steel tool box beside him and closes the lid firmly. Camera holds on the closed tool box.\n\nTHE COUPLER, identical in every shot: a real scaffold double coupler (EN 74 right-angle coupler) — two forged galvanised-steel clamp jaws joined back to back at 90 degrees by a central rivet, each jaw a curved C-shaped cap hinged on one side and closed by a T-bolt with a hexagon nut on the other side, dull silver zinc finish, about the size of a fist. It is NOT a U-bolt, NOT a shackle, NOT a single bolt.\nCHARACTERS: every crew member is the exact mascot design shown in @image1, @image2 and @image3, never altered: round navy head with a large blue glass visor and NO face, white hard hat with the red ALTRAD badge exactly as @image4 on the front, white ear defenders, metal neck, silver shoulder pads, two silver reflective bands on each sleeve and each lower leg, white circle chest badge, black gloves, black-and-grey safety boots, stylised chunky proportions. Only the coverall colour changes: Supervisor = red coverall (@image1-@image3); Scaffolder 1 = blue coverall (@image5, @image6); Scaffolder 2 = orange coverall (@image7, @image8); New Employee = yellow coverall (@image9, @image10) plus two thin green stripes across the top of his hard hat. These colours never change, whatever any other wording says. Nobody has a human face. Speaking is shown by head and hand gestures only.\nLOCATION, identical in every shot: one galvanised tube-and-fitting access scaffold, four lifts high, with timber boards, built against a process unit of a Qatar gas-to-liquids plant: pipe racks, distillation columns, a flare stack far behind; warm low sunrise light from the left, hazy desert sky.\nLOCATION, identical in every shot: one galvanised tube-and-fitting access scaffold, four lifts high, with timber boards, built against a process unit of a Qatar gas-to-liquids plant: pipe racks, distillation columns, a flare stack far behind; warm low sunrise light from the left, hazy desert sky.\nSTYLE: high-end 3D animated feature film render, cinematic, physically based realistic materials, realistic scale, dramatic lighting, shallow depth of field, smooth natural motion. No text, no subtitles, no captions, no watermark, no extra logos.\nSOUND: realistic sound effects only, matched to the action (metal clink, whoosh of the fall, a deep low time-freeze rumble, heavy metal creak as the car forms, reverse whoosh, tool box lid clunk). No speech, no music.",
+  "medias": [
+   {
+    "role": "image_references",
+    "value": "a03738d8-b670-4b4a-a0b1-a81e37115af9"
+   },
+   {
+    "role": "image_references",
+    "value": "e7adda3c-f6e0-4e38-b37f-ca04dc5e5c6a"
+   },
+   {
+    "role": "image_references",
+    "value": "ef02f196-632a-4cd5-bd42-81e41b43b32e"
+   },
+   {
+    "role": "image_references",
+    "value": "509bca16-c2c3-4753-8bf7-bd980c25f1b2"
+   },
+   {
+    "role": "image_references",
+    "value": "44f67198-b29f-40c1-8941-26f80aa3c96c"
+   },
+   {
+    "role": "image_references",
+    "value": "49c18d09-a200-44c5-9252-3c9a682c463f"
+   },
+   {
+    "role": "image_references",
+    "value": "15544d6f-909b-4952-b65b-408effbf7eef"
+   },
+   {
+    "role": "image_references",
+    "value": "07576e45-115f-4adf-a8a7-9f298877db82"
+   },
+   {
+    "role": "image_references",
+    "value": "8450162f-7cfd-446b-acc3-209f8d03ae95"
+   },
+   {
+    "role": "image_references",
+    "value": "668e2362-5c41-485f-ad44-c2ebbaac90f6"
+   },
+   {
+    "role": "image_references",
+    "value": "a5e1a81a-8a7a-4a83-b7ea-d2922b8e6dec"
+   }
+  ],
+  "note": "2026-12-10 user concept: falls at the guy, freezes, becomes an equivalent-weight object (≈1 t = small car), back to coupler, flies back, worker puts it in the tool box."
  }
 ]
