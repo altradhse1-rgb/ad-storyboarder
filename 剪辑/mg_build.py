@@ -35,7 +35,9 @@ def extra3d(n):
         if not os.path.exists(mp4): continue
         if json.load(open(js)).get('status') != 'accepted': continue
         ci_ = float(json.load(open(js)).get('in', 0.0))
-        out.append((mp4, ci_, round(dur(mp4) - 0.15 - ci_, 3)))
+        al = json.load(open(js)).get('at_line')
+        if al is None: continue
+        out.append((mp4, ci_, round(float(json.load(open(js)).get('out', dur(mp4) - 0.15)) - ci_, 3), al))
     return out
 CREW = ['配色/front_blue.png', '配色/front_orange.png', '配色/side_blue.png', '配色/side_orange.png']
 
@@ -159,6 +161,16 @@ def render_seg(still, seconds, k, out):
                     '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '19', '-r', str(FPS), out], check=True)
 
 
+def build_reprise(pieces, sd, out):
+    ins, fl = [], []
+    for i, (c, a, b) in enumerate(pieces):
+        ins += ['-i', J('生成/clips', c + '.mp4')]
+        fl.append(f'[{i}:v]trim={a}:{b},setpts=PTS-STARTPTS,scale={W}:{H},fps={FPS},format=yuv420p,setsar=1[p{i}]')
+    tot = sum(b - a for _, a, b in pieces)
+    fl.append(f"{''.join(f'[p{i}]' for i in range(len(pieces)))}concat=n={len(pieces)}:v=1:a=0,tpad=stop_mode=clone:stop_duration={max(0.0, sd - tot) + 0.1:.3f},trim=0:{sd},setpts=PTS-STARTPTS[v]")
+    subprocess.run(['ffmpeg', '-y', '-v', 'error'] + ins + ['-filter_complex', ';'.join(fl), '-map', '[v]', '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '18', '-r', str(FPS), '-an', out], check=True)
+
+
 def ass_time(t):
     h = int(t // 3600); m = int(t % 3600 // 60); s = t % 60
     return f'{h}:{m:02d}:{s:05.2f}'
@@ -198,6 +210,8 @@ def main(n, outp):
         voice.append((t + 0.4, vos[i], L[i]['text']))
         segs.append((i, sd)); t += sd
     total_pts = len(L)
+    rp = J('剪辑', f'V{n}_reprise.json')
+    REP = {k: v for k, v in json.load(open(rp)).items() if not k.startswith('_')} if os.path.exists(rp) else {}
     # render stills + segments in parallel
     def do(k_seg):
         k, (key, sd) = k_seg
@@ -205,6 +219,8 @@ def main(n, outp):
         mp4 = os.path.join(work, f'seg_{k:02d}.mp4')
         if os.path.exists(mp4) and abs(dur(mp4) - sd) < 0.1: return mp4
         png = os.path.join(work, f'seg_{k:02d}.png')
+        if REP.get(str(key)):
+            build_reprise(REP[str(key)], sd, mp4); return mp4
         if key == 'title':
             im = compose(k, 'SUPERVISOR', '', n, 0, total_pts, title=True)
         else:
@@ -257,23 +273,29 @@ def main(n, outp):
     if n == 1:
         fc.append(f'[0:a]atrim=0:{mg_from},aresample=48000,volume=-1.5dB[pre]'); labels.append('[pre]')
     X3 = extra3d(n)
-    nb = len(inputs) // 2 + 2; o3 = mg_from
-    for ci, (cf, cin, cd) in enumerate(X3):
-        o = int(o3 * 1000); o3 += cd
+    seg_start = {}; tt = mg_from if n == 1 else 0.0
+    for key, sd in segs:
+        if key == 'pre': tt = PRE1; continue
+        seg_start[key] = tt; tt += sd
+    X3 = [(cf, cin, cd, seg_start[al]) for cf, cin, cd, al in X3 if al in seg_start]
+    nb = len(inputs) // 2 + 2
+    for ci, (cf, cin, cd, t0) in enumerate(X3):
+        o = int(t0 * 1000)
         fc.append(f'[{nb+ci}:a]atrim={cin}:{cin+cd},asetpts=PTS-STARTPTS,aresample=48000,aformat=channel_layouts=stereo,volume=-14dB,afade=t=out:st={cd-0.5}:d=0.5,adelay={o}|{o}[xa{ci}]'); labels.append(f'[xa{ci}]')
     fc.append(f"{''.join(labels)}amix=inputs={len(labels)}:normalize=0:duration=longest,apad=pad_dur=8,loudnorm=I=-16:TP=-2.2:LRA=11,aresample=48000,atrim=0:{total:.3f}[aout]")
     # video graph
     vin = ['-i', mgv, '-i', J('剪辑/片尾/endcard_5s.mp4')]
-    for cf, cin, cd in X3: vin += ['-i', cf]
+    for cf, cin, cd, t0 in X3: vin += ['-i', cf]
     base = len(inputs) // 2
     vparts = []
     if n == 1:
         fc.append(f'[0:v]trim=0:{mg_from},setpts=PTS-STARTPTS,scale={W}:{H},fps={FPS},format=yuv420p,setsar=1[v0]'); vparts.append('[v0]')
-    k3 = 0.0
-    for ci, (cf, cin, cd) in enumerate(X3):
-        fc.append(f'[{base+2+ci}:v]trim={cin}:{cin+cd},setpts=PTS-STARTPTS,scale={W}:{H},fps={FPS},format=yuv420p,setsar=1[x{ci}]'); vparts.append(f'[x{ci}]')
-        k3 += cd
-    fc.append(f'[{base}:v]trim={k3}:,setpts=PTS-STARTPTS,scale={W}:{H},fps={FPS},format=yuv420p,setsar=1[v1]'); vparts.append('[v1]')
+    fc.append(f'[{base}:v]scale={W}:{H},fps={FPS},format=yuv420p,setsar=1[m0]'); last = '[m0]'
+    for ci, (cf, cin, cd, t0) in enumerate(X3):
+        r0 = t0 - (mg_from if n == 1 else 0.0)
+        fc.append(f'[{base+2+ci}:v]trim={cin}:{cin+cd},setpts=PTS-STARTPTS+{r0}/TB,scale={W}:{H},fps={FPS},format=yuv420p,setsar=1[x{ci}]')
+        fc.append(f"{last}[x{ci}]overlay=eof_action=pass:enable='between(t,{r0},{r0+cd})'[m{ci+1}]"); last = f'[m{ci+1}]'
+    vparts.append(last)
     fc.append(f'[{base+1}:v]trim=0:5,setpts=PTS-STARTPTS,scale={W}:{H},fps={FPS},format=yuv420p,setsar=1[v2]'); vparts.append('[v2]')
     fc.append(f"{''.join(vparts)}concat=n={len(vparts)}:v=1:a=0,subtitles='{ass}'[vout]")
     cmd = ['ffmpeg', '-y', '-v', 'error'] + inputs + vin + ['-filter_complex', ';'.join(fc), '-map', '[vout]', '-map', '[aout]',

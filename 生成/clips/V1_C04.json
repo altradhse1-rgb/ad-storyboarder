@@ -2,7 +2,7 @@
  "job_id": "67f768d9-72e2-43b5-8c2f-020b65f4f4b8",
  "what": "V1_C04 30s",
  "submitted": "2026-12-10T00:21Z",
- "status": "accepted",
+ "status": "pieces",
  "gate": {
   "logo": "pass",
   "characters_colours": "pass",
@@ -15,5 +15,6 @@
  ],
  "used_in": "V1 v3 121.0-150.8",
  "in": 2.3,
- "note": "shot 1 starts at 2.3 s: boot stamping on the tube (0.8-2.0 s) read as deliberate; from 2.3 the boots walk past and the tube rolls away by accident"
+ "note": "shot 1 starts at 2.3 s: boot stamping on the tube (0.8-2.0 s) read as deliberate; from 2.3 the boots walk past and the tube rolls away by accident",
+ "note2": "shot 2 (10-20 s) FAILED realism review: tube floating at head height; only shots 1 (from 2.3) and 3 are used, via \u526a\u8f91/V1_reprise.json"
 }

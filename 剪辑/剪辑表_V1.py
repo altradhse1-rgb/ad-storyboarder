@@ -50,21 +50,25 @@ vo(2, s16, 0.3)
 # 1.7 tube rolls into the gap -> L03 "Open gaps in the platform..." (10.1 s); hold the empty boards 4.2 s
 s17 = v(C2, 9.958, 19.5, a=CLIP_A, clarity=False, freeze=4.408, fx=push(19.5 - 9.958, 4.408), id="1.7")
 vo(3, s17, 3.6)
-# 1.8 knee brushes the coupler -> L04 "Things don't have to roll to fall..." (19.4 s)
-s18 = v(C2, 19.958, 30.0, a=CLIP_A, clarity=False, freeze=6.0, fx=push(30.0 - 19.958, 6.0), id="1.8")
-vo(4, s18, 0.3)   # 19.4 s: runs ~3.7 s on into 1.9a
-# 1.9a tube swing: only the first 2.2 s (before the spanner floats unnaturally, review 2026-12-10)
-s19a = v(C3, 0.0, 2.2, a=CLIP_A, clarity=False, id="1.9a")
-# 1.9b board slides the clip in, bag nudges the pin over -> L05 "And the work itself creates momentum..." (24.4 s)
-s19b = v(C3, 10.0, 14.75, a=CLIP_A, clarity=False, freeze=3.5, fx=push(4.75, 3.5), id="1.9b")
-vo(5, s19b, 1.7)
-# reprise of 1.2 boot nudging the coupler to the edge under "anything resting near a gap gets pushed"
-s19d = v(C1, 5.292, 9.667, a=CLIP_A * 0.8, clarity=False, id="1.9 reprise of 1.2 (boot nudges coupler)")
+# 1.8 (kneeling worker, spanner in hand) FAILED realism review 2026-12-10 (looks staged). Replaced:
+# reprise of 1.2, the boot nudging the coupler off the edge, under "A boot, a knee or an elbow touches a coupler..."
+s18 = v(C1, 5.292, 9.667, a=CLIP_A * 0.8, clarity=False, id="1.8 -> reprise of 1.2")
+vo(4, s18, 0.3)
+s18p = v(C1, 10.167, 19.958, a=CLIP_A * 0.8, clarity=False, id="1.8 cover: reprise of 1.3 (the fall)")
+s18q = v(C1, 25.042, 26.917, a=CLIP_A * 0.8, clarity=False, id="1.8 cover: sky")
+# 1.9a (tube across the face, floating spanner) FAILED realism review: removed.
+# 1.9b board slides the clip in, bag nudges the pin over -> L05 (24.4 s)
+s19b = v(C3, 10.0, 14.5, a=CLIP_A, clarity=False, freeze=3.75, fx=push(4.5, 3.75), id="1.9b")
+vo(5, s19b, 3.8)
+s19p = v(C1, 20.208, 24.583, a=CLIP_A * 0.8, clarity=False, id="1.9 cover: reprise of 1.4 (drop)")
+s19q = v(C1, 26.917, 29.125, a=CLIP_A * 0.8, clarity=False, id="1.9 cover: sky")
 # reprise of 1.7 (tube rolls into the gap) under "If it's near the gap, it's already in the drop zone."
 s19r = v(C2, 9.958, 19.5, a=CLIP_A * 0.8, clarity=False, freeze=4.208, fx=push(19.5 - 9.958, 4.208), id="1.9 reprise of 1.7")
-# 1.10 safe: boards butted tight, hand along the joint -> L06 "Fully board every working platform..."
-s110 = v(C3, 15.0, 25.0, a=CLIP_A, clarity=False, freeze=4.0, fx=push(10.0, 4.0), id="1.10")
-vo(6, s110, 0.4)  # 22.8 s: runs on over the Supervisor reprise
+# 1.10 (blue worker crawling over the boards) FAILED realism review: panel instead -> L06 (22.8 s)
+s110 = v(C2, 9.958, 17.5, a=CLIP_A * 0.8, clarity=False, id="1.10 cover: boards and loose tube")
+s110c = v(C1, 0.0, 5.042, a=CLIP_A * 0.8, clarity=False, id="1.10 cover: coupler at the edge")
+s110d = v(C3, 10.0, 11.417, a=CLIP_A * 0.8, clarity=False, id="1.10 cover: board clip")
+vo(6, s110, 0.4)
 # Supervisor reprise (from 1.6) to carry the rest of L06 ("...in the bag, on the rack, or tied off.")
 s110b = v(C2, 0.0, 9.708, a=CLIP_A * 0.8, clarity=False, id="1.10b Supervisor reprise")
 # end card
