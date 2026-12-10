@@ -26,7 +26,8 @@
   "note": "polished lines, user 2026-12-10; when done download over 剪辑/vo_N01_L00.wav and L01.wav, check with whisper. L02 unchanged.",
   "done": "11:41Z downloaded; long pauses (2-3 s) cut to 0.6 s -> L00 5.5 s (3 phrases), L01 9.1 s (5 phrases). Originals kept as *_raw.wav. Wording NOT yet verified: local whisper model can't be downloaded (huggingface blocked) - verify by ear/another transcriber at final review.",
   "3": "93ca6286-d485-4197-9aaa-4e386ea3f8d0",
-  "3_superseded": "691f19b8 ('You can stop this from ever happening.') - replaced by user 2026-12-10, do not use"
+  "3_superseded": "691f19b8 ('You can stop this from ever happening.') - replaced by user 2026-12-10, do not use",
+  "3_done": "12:50Z downloaded -> 剪辑/vo_N01_L03_raw.wav (4.9 s); trimmed: lead silence cut, 1.7 s gap before 'right?' -> 0.65 s => 剪辑/vo_N01_L03.wav (~2.8 s). Phrases: 'You don't want this to happen...' + 'right?'. Wording not machine-verified."
  },
  "order": "L00 freeze -> L01 car (car drops, blood, wipe) -> L03 after the reveal -> L02 at tool box/toe board"
 }
