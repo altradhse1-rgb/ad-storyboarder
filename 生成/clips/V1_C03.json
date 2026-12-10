@@ -1,1 +1,20 @@
-{"job_id":"cc90e072-b96e-4958-842c-ca6cc1e06831","what":"V1_C03 25s","submitted":"2026-12-09T21:08Z"}
+{
+ "job_id": "cc90e072-b96e-4958-842c-ca6cc1e06831",
+ "what": "V1_C03 25s",
+ "submitted": "2026-12-09T21:08Z",
+ "status": "done",
+ "file": "生成/clips/V1_C03.mp4",
+ "duration": 25.04,
+ "gate": {
+  "verdict": "accepted",
+  "checked": "2026-12-10T00:23Z",
+  "logo": "pass - red ALTRAD badge clear on orange and blue helmets",
+  "character": "pass - Scaffolder 2 orange, Scaffolder 1 blue; visor no face, ear defenders, silver bands",
+  "location": "pass - same galvanised scaffold, timber boards, plant + flare, sunrise light",
+  "action": "1.9a tube swing flicks spanner into board gap; 1.9b fittings bag and pin beside gap; 1.10 blue scaffolder kneels, hand along tight boards",
+  "artefacts": "none seen",
+  "evidence": [
+   "证据/V1_C03_tile.jpg"
+  ]
+ }
+}

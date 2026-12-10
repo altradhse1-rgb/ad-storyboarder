@@ -1,7 +1,7 @@
 """Video 1 — Dropped Objects. Edit list for .claude/tools/assemble.py.
 Timeline follows the narration: each shot is held (freeze on its last frame) where a line needs more time than the shot.
 Clips: V1_C01 = shots 1.1-1.5 (cuts at 5.167,10.042,20.083,24.708/24.917), V1_C02 = 1.6-1.8 (cuts at 9.833,19.833).
-V1_C03 (1.9a,1.9b,1.10) is added when it lands. End card 5 s.
+V1_C03 = 1.9a/1.9b/1.10 (cuts at 9.875,14.875). End card 5 s.
 """
 
 LOOK = "none"
@@ -51,8 +51,20 @@ vo(2, s16, 0.3)
 s17 = v(C2, 9.958, 19.708, a=CLIP_A, clarity=False, freeze=4.2, fx=push(19.708 - 9.958, 4.2), id="1.7")
 vo(3, s17, 3.6)
 # 1.8 knee brushes the coupler -> L04 "Things don't have to roll to fall..." (19.4 s)
-s18 = v(C2, 19.958, 30.0, a=CLIP_A, clarity=False, freeze=10.0, fx=push(30.0 - 19.958, 10.0), id="1.8")
-vo(4, s18, 0.3)
+s18 = v(C2, 19.958, 30.0, a=CLIP_A, clarity=False, freeze=6.0, fx=push(30.0 - 19.958, 6.0), id="1.8")
+vo(4, s18, 0.3)   # 19.4 s: runs ~3.7 s on into 1.9a
+# 1.9a tube swing flicks the spanner into the gap -> L05 "And the work itself creates momentum..." (24.4 s, runs to the reprise)
+s19a = v(C3, 0.0, 9.75, a=CLIP_A, clarity=False, id="1.9a")
+vo(5, s19a, 3.9)
+# 1.9b board slides the clip in, bag nudges the pin over
+s19b = v(C3, 10.0, 14.75, a=CLIP_A, clarity=False, freeze=2.0, fx=push(4.75, 2.0), id="1.9b")
+# reprise of 1.7 (tube rolls into the gap) under "If it's near the gap, it's already in the drop zone."
+s19r = v(C2, 9.958, 19.708, a=CLIP_A * 0.8, clarity=False, freeze=2.5, fx=push(19.708 - 9.958, 2.5), id="1.9 reprise of 1.7")
+# 1.10 safe: boards butted tight, hand along the joint -> L06 "Fully board every working platform..."
+s110 = v(C3, 15.0, 25.0, a=CLIP_A, clarity=False, freeze=4.0, fx=push(10.0, 4.0), id="1.10")
+vo(6, s110, 0.4)  # 22.8 s: runs on over the Supervisor reprise
+# Supervisor reprise (from 1.6) to carry the rest of L06 ("...in the bag, on the rack, or tied off.")
+s110b = v(C2, 0.0, 9.708, a=CLIP_A * 0.8, clarity=False, id="1.10b Supervisor reprise")
 # end card
 s_end = v("剪辑/片尾/endcard_5s.mp4", 0.0, 5.0, a=0, fi=0.5, id="endcard")
 # instrumental sting (seed_audio, checked: swell, hit at ~2 s, held chord; no speech)
