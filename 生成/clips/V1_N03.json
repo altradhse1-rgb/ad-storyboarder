@@ -1,6 +1,8 @@
 {
- "status": "submitted",
+ "status": "passed",
  "job_id": "86150320-d4fa-4728-9c7c-0a6ffdb25999",
  "submitted": "2026-12-10T16:15Z",
- "note": "18 s, 13 refs (coupler photos @image11/12 + reveal plate @image13); old cancelled job 824aad79 superseded"
+ "note": "18 s, 13 refs (coupler photos @image11/12 + reveal plate @image13); old cancelled job 824aad79 superseded",
+ "downloaded": "2026-12-10T19:45Z",
+ "check": "0-14.5s: sunny, plain white helmets, yellow employee, red Supervisor walks/points/spreads arms, coupler turns into real silver hatchback hanging above him. Shot 3 (fall, low angle from below): car seen from underneath reads brownish; usable only up to the frame before contact; cut there. Minor flaw accepted - no time for a redo."
 }

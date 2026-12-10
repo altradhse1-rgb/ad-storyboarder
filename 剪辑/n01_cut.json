@@ -1,6 +1,6 @@
 {
  "n02": {
-  "src": "\u751f\u6210/clips/V1_N02.mp4",
+  "src": "生成/clips/V1_N02.mp4",
   "in": 0,
   "out": 15.0,
   "shots": [
@@ -14,15 +14,16 @@
   "touch": 3.8
  },
  "n03": {
-  "src": "\u751f\u6210/clips/V1_N03.mp4",
+  "src": "生成/clips/V1_N03.mp4",
   "freeze": 0.5,
-  "fs": 14.5,
-  "fe": 17.5,
+  "fs": 16.0,
+  "fe": 17.75,
   "l00_at": 1.2,
-  "transform_at": 7.0
+  "transform_at": 7.0,
+  "_note": "N03 real: cut to low-angle shot at 14.208; car holds then drops 16.0-17.75; 17.875 near contact -> cut at 17.75"
  },
  "n05": {
-  "src": "\u751f\u6210/clips/V1_N05.mp4",
+  "src": "生成/clips/V1_N05.mp4",
   "shot2": 5.0,
   "shot3": 9.0,
   "out": 15.0,
