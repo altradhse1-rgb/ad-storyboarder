@@ -5,9 +5,9 @@ Time is frozen in this beat, so the plate is a still (素材库/场景/V1_reveal
 his hand is the one wiping the lens). The camera holds tight on the New Employee's helmet with the car's
 underside above it while the blood is on the lens, then eases back to the full frame as the rag clears it.
 
-  python3 剪辑/n01_reveal.py plate.png out.mp4 [dur=6.0] [cx=0.5] [cy=0.58] [zoom=2.4] [t0=2.1] [t1=5.2]
+  python3 剪辑/n01_reveal.py plate.png out.mp4 [dur=6.0] [cx=0.5] [cy=0.58] [zoom=2.0] [t0=2.1] [t1=5.2]
     cx, cy  centre of the close frame, as a fraction of the plate (his helmet / car underside)
-    zoom    how tight the close frame is (2.4 = 1/2.4 of the plate width)
+    zoom    how tight the close frame is (2.0 = half the plate width; keep <=2.0 on a 2k plate so it stays sharp)
     t0..t1  when the widening runs (seconds from the cut to blood; the rag clears the lens at ~1.6-2.35 s)
 """
 import sys, subprocess
@@ -24,7 +24,7 @@ def ease_io(x):
 def main():
     a = sys.argv[1:]
     plate, out = a[0], a[1]
-    dur, cx, cy, zoom, t0, t1 = [float(v) for v in (a[2:] + ['6.0', '0.5', '0.58', '2.4', '2.1', '5.2'][len(a[2:]):])]
+    dur, cx, cy, zoom, t0, t1 = [float(v) for v in (a[2:] + ['6.0', '0.5', '0.58', '2.0', '2.1', '5.2'][len(a[2:]):])]
     src = Image.open(plate).convert('RGB')
     # fit the plate to 16:9 (centre crop) at its own resolution
     sw, sh = src.size
