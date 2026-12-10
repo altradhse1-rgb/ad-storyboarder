@@ -1,1 +1,17 @@
-{"job_id":"67f768d9-72e2-43b5-8c2f-020b65f4f4b8","what":"V1_C04 30s","submitted":"2026-12-10T00:21Z"}
+{
+ "job_id": "67f768d9-72e2-43b5-8c2f-020b65f4f4b8",
+ "what": "V1_C04 30s",
+ "submitted": "2026-12-10T00:21Z",
+ "status": "accepted",
+ "gate": {
+  "logo": "pass",
+  "characters_colours": "pass",
+  "location": "pass",
+  "artefacts": "none"
+ },
+ "cuts": [
+  10.0,
+  20.0
+ ],
+ "used_in": "V1 v3 121.0-150.8"
+}
