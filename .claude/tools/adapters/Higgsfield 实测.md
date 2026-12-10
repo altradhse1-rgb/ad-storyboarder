@@ -45,3 +45,4 @@
 - 试用 unlimited 的图和视频（2026-12-09）：05:00–09:18 UTC 之间 nano_banana_pro 约 20 张、Seedance 2.5 4 条（23–25 秒、带首帧和参考图）都按 0 积分正常出了，间隔约 8 分钟一条。09:18 之后提交的图和视频一律停在 "waiting"，不开始（11:31 提交的到 12:50 仍是 waiting；12:51 新提交的 nano_banana_pro 也直接进 waiting，且显示成 nano_banana_2）。同一时间音频照常 8–10 分钟出。像是图/视频的 unlimited 有隐藏的日用量，用完后排到之后再跑；什么时候恢复不知道。账户上没有别的在跑。
 
 - 2026-12-09 14:38 UTC: the trial queue moved again after ~5h20m stuck (jobs submitted 09:18–11:31 finished; result files stamped 11:31). Line-up image + shot 1.1 test came back. Not a hard daily cap — a long server queue for unlimited jobs.
+- 2026-12-10：用户看 V1 反馈"有些镜头不真实、不合逻辑、踢管子像故意的"。实测 Seedance 2.5 多镜头提示里写"A boot kicks the tube"会出踩/踢的动作；"tube swing flicks a spanner"出了扳手悬空打转。之后所有未提交的片段提示词加了 REALISM AND LOGIC 段（物理、无悬空、意外而非故意、无穿模、无爬行）。
