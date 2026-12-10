@@ -1,1 +1,21 @@
-{"supervisor_N01":{"0":null,"1":"2415d9a1-e7ee-4a1a-883e-23881efe9e8d","2":"3de6563f-87f7-4d28-a30d-e7795c6690a4"},"ref":"7a556dbf-84b6-4203-9e6c-bb4b7530e5b5"}
+{
+ "supervisor_N01": {
+  "0": "295245d7-068f-49c5-bcf8-72a419bf9aad",
+  "1": "2415d9a1-e7ee-4a1a-883e-23881efe9e8d",
+  "2": "3de6563f-87f7-4d28-a30d-e7795c6690a4"
+ },
+ "ref": "7a556dbf-84b6-4203-9e6c-bb4b7530e5b5",
+ "done": {
+  "1": "剪辑/vo_N01_L01.wav (7.8 s; heard: 'from twenty metres it hits like a car it would kill him instantly')",
+  "2": "剪辑/vo_N01_L02.wav (5.3 s; heard: 'secure it and it never falls')"
+ },
+ "sfx": {
+  "timestop": "b41be9ce-40d2-44b2-b870-bef5c5c765ca",
+  "transform_groan": null
+ },
+ "lines": {
+  "0": "See this? A few seconds ago... it was a half-kilo coupler.",
+  "1": "From twenty metres, it hits like a car. It would kill him instantly.",
+  "2": "Secure it... and it never falls."
+ }
+}
