@@ -19,5 +19,11 @@
   },
   "note": "配色/*.png: user's own views with only red coverall pixels recoloured (luminance kept); top 36% of image untouched so the red ALTRAD helmet badge stays. Made 2026-12-09."
  },
- "altrad_logo.png": "509bca16-c2c3-4753-8bf7-bd980c25f1b2"
+ "altrad_logo.png": "509bca16-c2c3-4753-8bf7-bd980c25f1b2",
+ "NewEmployee_v2": {
+  "front_full": "725cb5a5-28b3-4ae7-ab46-99be9b242278 (NewEmployee_yellow_ref.png = yellow figure cropped from approved lineup_v1.png, the user's own picture 2026-12-10)",
+  "helmet_closeup": "343023e6-ae98-4e69-8958-c90f0c34e589 (NewEmployee_helmet_user.png, user's image 2026-12-10)",
+  "side_striped": "6edfff42-04a2-446a-983d-14cf5fab3137 (配色/side_yellow_striped.png, stripes painted to match)",
+  "note": "old 配色 yellow refs had NO stripes -> model invented bands. Use v2 only."
+ }
 }
