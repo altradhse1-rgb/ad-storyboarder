@@ -1,5 +1,6 @@
 {
- "job_id": "ab2bd0ef-41e4-42c5-9371-830b8b53dedd",
- "what": "V1_N02 15 s slow-motion fall over 5 long angles, plain helmets, sunny",
- "submitted": "2026-12-10T11:1xZ"
+ "status": "submitted",
+ "job_id": "325d0fd1-7914-41ce-bab2-1c9fd3fcb3be",
+ "submitted": "2026-12-10T12:59:16.349253Z",
+ "note": "resubmitted 2026-12-10 ~13:10 with the user's coupler photos (@image11/@image12); old job ab2bd0ef and keyframe 342ea98c are gone (lookup_failed; user cleared the queue: 'there is no work now')"
 }
