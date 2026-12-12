@@ -1,0 +1,35 @@
+{
+ "n02": {
+  "src": "生成/clips/V1_N01.mp4",
+  "in": 0,
+  "out": 24.0,
+  "shots": [
+   0,
+   3.917,
+   6.5,
+   12.083,
+   17.958,
+   24.0
+  ],
+  "touch": 2.0,
+  "_note": "2026-12-12 user: earlier N01 clip had better continuity (kick -> fall -> hover above helmet)"
+ },
+ "n03": {
+  "src": "生成/clips/V1_N03b.mp4",
+  "freeze": 0.0,
+  "fs": 15.0,
+  "fe": 16.75,
+  "l00_at": 0.3,
+  "transform_at": 6.0,
+  "_note": "N03 trimmed from 1.0 s"
+ },
+ "n05": {
+  "src": "生成/clips/V1_N05.mp4",
+  "shot2": 6.0,
+  "shot3": 8.958,
+  "out": 15.0,
+  "l03_at": 2.5,
+  "l02_off": 0.3,
+  "_note": "N05 real: reveal 0-6 continuous pull-back, fold+fly 6-8.958, tool box 8.958-12.083, toe board 12.083-15"
+ }
+}
